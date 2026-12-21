@@ -281,7 +281,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.01,
         "ictIndex": 29.2,
-        "priceChangeTarget": 24.415876586855216,
+        "priceChangeTarget": 20.157679853582994,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -628,7 +628,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0.3,
-        "priceChangeTarget": -54.21686746987952,
+        "priceChangeTarget": -60.20942408376963,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -1322,7 +1322,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 2.44,
         "ictIndex": 68.2,
-        "priceChangeTarget": 51.367225110725975,
+        "priceChangeTarget": 51.50226003722415,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -1669,7 +1669,7 @@ export const PLAYERS = [
         "xA90": 0.1,
         "xGI": 1.4,
         "ictIndex": 36.8,
-        "priceChangeTarget": -14.077785731329037,
+        "priceChangeTarget": -17.508169073468956,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -2016,7 +2016,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.26,
         "ictIndex": 4.4,
-        "priceChangeTarget": 32.79162152401589,
+        "priceChangeTarget": 26.53588439493017,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -2363,7 +2363,7 @@ export const PLAYERS = [
         "xA90": 0.12,
         "xGI": 0.9,
         "ictIndex": 16.1,
-        "priceChangeTarget": -51.95195195195195,
+        "priceChangeTarget": -54.330708661417326,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -2702,7 +2702,7 @@ export const PLAYERS = [
         "team": "ARS",
         "position": "DEF",
         "price": 5.6,
-        "ownership": 39.7,
+        "ownership": 39.6,
         "points": 65,
         "xG": 1.26,
         "xA": 1.12,
@@ -2710,7 +2710,7 @@ export const PLAYERS = [
         "xA90": 0.1,
         "xGI": 2.38,
         "ictIndex": 50.9,
-        "priceChangeTarget": -71.1456598186193,
+        "priceChangeTarget": -76.09416645561224,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -3052,12 +3052,12 @@ export const PLAYERS = [
         "ownership": 0.7,
         "points": 87,
         "xG": 0.16,
-        "xA": 0.16,
+        "xA": 0.26,
         "xG90": 0.04,
-        "xA90": 0.04,
-        "xGI": 0.32,
+        "xA90": 0.07,
+        "xGI": 0.42,
         "ictIndex": 12,
-        "priceChangeTarget": 76.58862876254182,
+        "priceChangeTarget": 79.59028831562975,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -3399,12 +3399,12 @@ export const PLAYERS = [
         "ownership": 3.3,
         "points": 45,
         "xG": 0.18,
-        "xA": 1.94,
+        "xA": 1.9,
         "xG90": 0.02,
         "xA90": 0.23,
-        "xGI": 2.12,
+        "xGI": 2.08,
         "ictIndex": 35.9,
-        "priceChangeTarget": 67.6923076923077,
+        "priceChangeTarget": 73.97369759500108,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -3751,7 +3751,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.01,
         "ictIndex": 2.7,
-        "priceChangeTarget": -67.22689075630252,
+        "priceChangeTarget": -66.72760511882998,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -4098,7 +4098,7 @@ export const PLAYERS = [
         "xA90": 0.18,
         "xGI": 4.83,
         "ictIndex": 63,
-        "priceChangeTarget": -86.4957264957265,
+        "priceChangeTarget": -86.30672926447575,
         "setPieceDuty": {
             "pk": true,
             "fk": false,
@@ -4437,7 +4437,7 @@ export const PLAYERS = [
         "team": "ARS",
         "position": "MID",
         "price": 7.4,
-        "ownership": 11.7,
+        "ownership": 11.6,
         "points": 67,
         "xG": 0.61,
         "xA": 3.26,
@@ -4445,7 +4445,7 @@ export const PLAYERS = [
         "xA90": 0.24,
         "xGI": 3.87,
         "ictIndex": 75.5,
-        "priceChangeTarget": -33.81807605613321,
+        "priceChangeTarget": -35.354560446530506,
         "setPieceDuty": {
             "pk": false,
             "fk": true,
@@ -4792,7 +4792,7 @@ export const PLAYERS = [
         "xA90": 0.11,
         "xGI": 2.3,
         "ictIndex": 32.6,
-        "priceChangeTarget": -68.03364879074658,
+        "priceChangeTarget": -70.09966777408638,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -5130,16 +5130,16 @@ export const PLAYERS = [
         "web_name": "Ødegaard",
         "team": "ARS",
         "position": "MID",
-        "price": 6.7,
+        "price": 6.8,
         "ownership": 19.7,
         "points": 77,
         "xG": 3.71,
-        "xA": 3.72,
+        "xA": 3.75,
         "xG90": 0.26,
         "xA90": 0.26,
-        "xGI": 7.43,
+        "xGI": 7.46,
         "ictIndex": 115.5,
-        "priceChangeTarget": 67.94845779220779,
+        "priceChangeTarget": 63.93815437777811,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -5480,13 +5480,13 @@ export const PLAYERS = [
         "price": 6.2,
         "ownership": 0.8,
         "points": 72,
-        "xG": 1.87,
+        "xG": 2.05,
         "xA": 2.17,
-        "xG90": 0.19,
+        "xG90": 0.21,
         "xA90": 0.22,
-        "xGI": 4.04,
+        "xGI": 4.22,
         "ictIndex": 75.4,
-        "priceChangeTarget": -54.54809648358035,
+        "priceChangeTarget": -55.988315481986376,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -5571,7 +5571,7 @@ export const PLAYERS = [
                 "opp": "HUL",
                 "loc": "H",
                 "diff": 3,
-                "actualPts": 8
+                "actualPts": 10
             },
             {
                 "gw": 11,
@@ -5833,7 +5833,7 @@ export const PLAYERS = [
         "xA90": 0.16,
         "xGI": 2.18,
         "ictIndex": 22.9,
-        "priceChangeTarget": -50.161812297734635,
+        "priceChangeTarget": -51.461988304093566,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -6527,7 +6527,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 0.27,
         "ictIndex": 5.1,
-        "priceChangeTarget": -71.81208053691275,
+        "priceChangeTarget": -69.81132075471697,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -6874,7 +6874,7 @@ export const PLAYERS = [
         "xA90": 0.17,
         "xGI": 0.13,
         "ictIndex": 4.1,
-        "priceChangeTarget": -12.62135922330097,
+        "priceChangeTarget": -16.8141592920354,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -7915,7 +7915,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 90.47791078645457,
+        "priceChangeTarget": -84.47960678880607,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -8262,7 +8262,7 @@ export const PLAYERS = [
         "xA90": 0.31,
         "xGI": 3.16,
         "ictIndex": 33.6,
-        "priceChangeTarget": -33.42222222222222,
+        "priceChangeTarget": -36.049192928516526,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -8601,15 +8601,15 @@ export const PLAYERS = [
         "team": "ARS",
         "position": "FWD",
         "price": 7.4,
-        "ownership": 6.4,
+        "ownership": 6.5,
         "points": 65,
-        "xG": 4.95,
+        "xG": 4.8,
         "xA": 0.88,
-        "xG90": 0.39,
+        "xG90": 0.38,
         "xA90": 0.07,
-        "xGI": 5.83,
+        "xGI": 5.68,
         "ictIndex": 68,
-        "priceChangeTarget": 58.948281299274676,
+        "priceChangeTarget": 63.83321518334729,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -9303,7 +9303,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.72,
         "ictIndex": 34.6,
-        "priceChangeTarget": -72.07817090305275,
+        "priceChangeTarget": -70.56232067415222,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -9644,13 +9644,13 @@ export const PLAYERS = [
         "price": 6.7,
         "ownership": 1.8,
         "points": 154,
-        "xG": 1.56,
-        "xA": 0.86,
-        "xG90": 0.16,
-        "xA90": 0.09,
-        "xGI": 2.42,
+        "xG": 1.6,
+        "xA": 0.94,
+        "xG90": 0.17,
+        "xA90": 0.1,
+        "xGI": 2.54,
         "ictIndex": 45.1,
-        "priceChangeTarget": -42.857142857142854,
+        "priceChangeTarget": -44.62514875049584,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -9969,7 +9969,7 @@ export const PLAYERS = [
         "saves90": 0,
         "goalsConceded": 0,
         "goalsConceded90": 1.16,
-        "dcPer90": 9.46,
+        "dcPer90": 9.57,
         "transferredThisSeason": false,
         "oldTeam": null,
         "news": "",
@@ -9991,13 +9991,13 @@ export const PLAYERS = [
         "price": 6,
         "ownership": 3.5,
         "points": 75,
-        "xG": 1.12,
-        "xA": 1.7,
+        "xG": 1.15,
+        "xA": 1.69,
         "xG90": 0.13,
         "xA90": 0.2,
-        "xGI": 2.82,
+        "xGI": 2.84,
         "ictIndex": 51.5,
-        "priceChangeTarget": 48.867562380038386,
+        "priceChangeTarget": 55.154719328253776,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -10344,7 +10344,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 2.8,
-        "priceChangeTarget": -18.51851851851852,
+        "priceChangeTarget": -17.391304347826086,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -11038,7 +11038,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 0.95,
         "ictIndex": 29.8,
-        "priceChangeTarget": -43.22033898305085,
+        "priceChangeTarget": -43.26561324303988,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -11385,7 +11385,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.23,
         "ictIndex": 15,
-        "priceChangeTarget": 1.0526315789473684,
+        "priceChangeTarget": 0.9230769230769231,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -11732,7 +11732,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 1.79,
         "ictIndex": 27.3,
-        "priceChangeTarget": -32.650073206442165,
+        "priceChangeTarget": -33.93782383419689,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -12079,7 +12079,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0.3,
-        "priceChangeTarget": -43.47826086956522,
+        "priceChangeTarget": -40.42553191489361,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -12426,7 +12426,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 1.38,
         "ictIndex": 43.1,
-        "priceChangeTarget": 31.611570247933884,
+        "priceChangeTarget": 32.42258652094718,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -12773,7 +12773,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.85,
         "ictIndex": 40.9,
-        "priceChangeTarget": -98.67342957471713,
+        "priceChangeTarget": -98.73595505617978,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -13814,7 +13814,7 @@ export const PLAYERS = [
         "xA90": 0.2,
         "xGI": 3.94,
         "ictIndex": 54.6,
-        "priceChangeTarget": -40.106951871657756,
+        "priceChangeTarget": -41.365461847389554,
         "setPieceDuty": {
             "pk": false,
             "fk": true,
@@ -14508,7 +14508,7 @@ export const PLAYERS = [
         "xA90": 0.18,
         "xGI": 5.83,
         "ictIndex": 97.9,
-        "priceChangeTarget": -64.11175540326832,
+        "priceChangeTarget": -63.851738632021394,
         "setPieceDuty": {
             "pk": true,
             "fk": false,
@@ -14855,7 +14855,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 0.89,
         "ictIndex": 27.2,
-        "priceChangeTarget": -47.82608695652174,
+        "priceChangeTarget": -47.867298578199055,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -15202,7 +15202,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.94,
         "ictIndex": 38.8,
-        "priceChangeTarget": -56.88816855753647,
+        "priceChangeTarget": -57.86350148367953,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -15896,7 +15896,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -92.7194335078973,
+        "priceChangeTarget": 81.74183341976385,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -16243,7 +16243,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -60.752688172043015,
+        "priceChangeTarget": -61.17936117936118,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -16591,7 +16591,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 0.25,
         "ictIndex": 9.2,
-        "priceChangeTarget": 24.03846153846154,
+        "priceChangeTarget": 25.649622799664712,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -16938,7 +16938,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 1.9,
         "ictIndex": 60.5,
-        "priceChangeTarget": 31.599539700805522,
+        "priceChangeTarget": 30.309665311229278,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -17285,7 +17285,7 @@ export const PLAYERS = [
         "xA90": 0.22,
         "xGI": 4.65,
         "ictIndex": 79.8,
-        "priceChangeTarget": -30.181162856871858,
+        "priceChangeTarget": -31.34454491675822,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -17632,7 +17632,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 1.15,
         "ictIndex": 31.9,
-        "priceChangeTarget": 15.326633165829145,
+        "priceChangeTarget": 16.27906976744186,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -18326,7 +18326,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 1.1,
-        "priceChangeTarget": 10.582010582010582,
+        "priceChangeTarget": 9.223300970873787,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -18673,7 +18673,7 @@ export const PLAYERS = [
         "xA90": 0.13,
         "xGI": 0.14,
         "ictIndex": 2.9,
-        "priceChangeTarget": -92.5,
+        "priceChangeTarget": -91.11111111111111,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -19020,7 +19020,7 @@ export const PLAYERS = [
         "xA90": 0.1,
         "xGI": 7.68,
         "ictIndex": 100.7,
-        "priceChangeTarget": 33.112115590625244,
+        "priceChangeTarget": 30.816086547507055,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -19367,7 +19367,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 1.16,
         "ictIndex": 15.3,
-        "priceChangeTarget": -40.60085836909872,
+        "priceChangeTarget": -39.700078926598266,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -19714,7 +19714,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.05,
         "ictIndex": 6.3,
-        "priceChangeTarget": 12.82051282051282,
+        "priceChangeTarget": 4.3478260869565215,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -20062,7 +20062,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.01,
         "ictIndex": 33.7,
-        "priceChangeTarget": -21.587044534412954,
+        "priceChangeTarget": -22.049192257313347,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -20409,7 +20409,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -28.846153846153843,
+        "priceChangeTarget": -31.666666666666664,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -21104,7 +21104,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.14,
         "ictIndex": 15.3,
-        "priceChangeTarget": -6.467661691542288,
+        "priceChangeTarget": -8.609271523178808,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -21451,7 +21451,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 1.1,
         "ictIndex": 15.9,
-        "priceChangeTarget": -89.27444794952682,
+        "priceChangeTarget": -90.14492753623189,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -21798,7 +21798,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 0.52,
         "ictIndex": 18.5,
-        "priceChangeTarget": 56.16438356164384,
+        "priceChangeTarget": 56.016597510373444,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -22145,7 +22145,7 @@ export const PLAYERS = [
         "xA90": 0.22,
         "xGI": 1.29,
         "ictIndex": 35.4,
-        "priceChangeTarget": 7.470511140235911,
+        "priceChangeTarget": 6.826347305389222,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -22492,7 +22492,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -24.050632911392405,
+        "priceChangeTarget": -24.336283185840706,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -22839,7 +22839,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 64.17910447761194,
+        "priceChangeTarget": 56.41025641025641,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -23186,7 +23186,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 24,
-        "priceChangeTarget": -12.801114871590682,
+        "priceChangeTarget": -12.671649574135232,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -23525,7 +23525,7 @@ export const PLAYERS = [
         "team": "BOU",
         "position": "GKP",
         "price": 3.9,
-        "ownership": 2.9,
+        "ownership": 2.8,
         "points": 75,
         "xG": 0,
         "xA": 0,
@@ -23533,7 +23533,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -64.2888790429774,
+        "priceChangeTarget": -63.3201581027668,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -24227,7 +24227,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 2.33,
         "ictIndex": 63.9,
-        "priceChangeTarget": 67.11959187677819,
+        "priceChangeTarget": 66.17194063287594,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -24574,7 +24574,7 @@ export const PLAYERS = [
         "xA90": 0.09,
         "xGI": 1.66,
         "ictIndex": 53.3,
-        "priceChangeTarget": -70.9211986681465,
+        "priceChangeTarget": -71.26908553603678,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -24921,7 +24921,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.01,
         "ictIndex": 1.4,
-        "priceChangeTarget": -1.8691588785046727,
+        "priceChangeTarget": -2.5,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -25268,7 +25268,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 18.367346938775512,
+        "priceChangeTarget": 20,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -25615,7 +25615,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 1.26,
         "ictIndex": 29.8,
-        "priceChangeTarget": 21.641791044776117,
+        "priceChangeTarget": 20.700985761226725,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -25962,7 +25962,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 40,
+        "priceChangeTarget": 39.130434782608695,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -26309,7 +26309,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0.1,
-        "priceChangeTarget": -19.078947368421055,
+        "priceChangeTarget": -21.068249258160236,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -26657,7 +26657,7 @@ export const PLAYERS = [
         "xA90": 0.09,
         "xGI": 4.87,
         "ictIndex": 74.1,
-        "priceChangeTarget": -90.33391915641477,
+        "priceChangeTarget": -90.25346224196498,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -26996,7 +26996,7 @@ export const PLAYERS = [
         "team": "BOU",
         "position": "MID",
         "price": 6.9,
-        "ownership": 36.9,
+        "ownership": 36.7,
         "points": 84,
         "xG": 4.93,
         "xA": 2.99,
@@ -27004,7 +27004,7 @@ export const PLAYERS = [
         "xA90": 0.21,
         "xGI": 7.92,
         "ictIndex": 116.6,
-        "priceChangeTarget": -81.70903292374074,
+        "priceChangeTarget": -82.8364855660921,
         "setPieceDuty": {
             "pk": false,
             "fk": true,
@@ -27351,7 +27351,7 @@ export const PLAYERS = [
         "xA90": 0.17,
         "xGI": 2.75,
         "ictIndex": 51.9,
-        "priceChangeTarget": -89.65057348626301,
+        "priceChangeTarget": -90.28379028379028,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -27698,7 +27698,7 @@ export const PLAYERS = [
         "xA90": 0.21,
         "xGI": 4.97,
         "ictIndex": 77.7,
-        "priceChangeTarget": -56.68965517241379,
+        "priceChangeTarget": -57.33825111418472,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -28045,7 +28045,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 0.47,
         "ictIndex": 15.2,
-        "priceChangeTarget": -50.56179775280899,
+        "priceChangeTarget": -52.52525252525253,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -28392,7 +28392,7 @@ export const PLAYERS = [
         "xA90": 0.26,
         "xGI": 0.42,
         "ictIndex": 10.1,
-        "priceChangeTarget": -20.833333333333336,
+        "priceChangeTarget": -15.384615384615385,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -28739,7 +28739,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 0.87,
         "ictIndex": 26.1,
-        "priceChangeTarget": 10.047846889952153,
+        "priceChangeTarget": 11.554921540656206,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -29086,7 +29086,7 @@ export const PLAYERS = [
         "xA90": 0.14,
         "xGI": 0.87,
         "ictIndex": 11,
-        "priceChangeTarget": -12.244897959183673,
+        "priceChangeTarget": -15.09433962264151,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -29433,7 +29433,7 @@ export const PLAYERS = [
         "xA90": 0.15,
         "xGI": 2.17,
         "ictIndex": 30.5,
-        "priceChangeTarget": -62.58064516129033,
+        "priceChangeTarget": -64.91228070175438,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -29780,7 +29780,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0.3,
-        "priceChangeTarget": -40,
+        "priceChangeTarget": -45.45454545454545,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -30127,7 +30127,7 @@ export const PLAYERS = [
         "xA90": 0.25,
         "xGI": 1.45,
         "ictIndex": 21.1,
-        "priceChangeTarget": 5.208333333333334,
+        "priceChangeTarget": 7.4074074074074066,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -30474,7 +30474,7 @@ export const PLAYERS = [
         "xA90": 0.15,
         "xGI": 2.18,
         "ictIndex": 14.2,
-        "priceChangeTarget": -74.62246137823294,
+        "priceChangeTarget": -75.0039450844248,
         "setPieceDuty": {
             "pk": true,
             "fk": false,
@@ -30814,7 +30814,7 @@ export const PLAYERS = [
         "team": "BOU",
         "position": "FWD",
         "price": 6.8,
-        "ownership": 32.1,
+        "ownership": 32,
         "points": 82,
         "xG": 6.11,
         "xA": 1.42,
@@ -30822,7 +30822,7 @@ export const PLAYERS = [
         "xA90": 0.1,
         "xGI": 7.53,
         "ictIndex": 101.6,
-        "priceChangeTarget": -84.97920046844692,
+        "priceChangeTarget": -85.20463779605589,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -31169,7 +31169,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -48.83685746349143,
+        "priceChangeTarget": -100,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -31516,7 +31516,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 0.69,
         "ictIndex": 5.8,
-        "priceChangeTarget": 3.9764359351988214,
+        "priceChangeTarget": 4.441453566621804,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -31863,7 +31863,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 3.57,
         "ictIndex": 65.6,
-        "priceChangeTarget": 79.2147338595426,
+        "priceChangeTarget": 78.3601912519922,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -32210,7 +32210,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0.5,
-        "priceChangeTarget": -85.96491228070175,
+        "priceChangeTarget": -88.05970149253731,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -32557,7 +32557,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.1,
         "ictIndex": 2.6,
-        "priceChangeTarget": -17.647058823529413,
+        "priceChangeTarget": -14.792899408284024,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -32904,7 +32904,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -26.53061224489796,
+        "priceChangeTarget": -29.72972972972973,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -33251,7 +33251,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.05,
         "ictIndex": 42.4,
-        "priceChangeTarget": -93.5123281809916,
+        "priceChangeTarget": -93.66709246339786,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -33598,7 +33598,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 88.05333333333333,
+        "priceChangeTarget": 87.68496420047732,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -33945,7 +33945,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.56,
         "ictIndex": 12.8,
-        "priceChangeTarget": -89.65517241379311,
+        "priceChangeTarget": -88.49557522123894,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -34292,7 +34292,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.65,
         "ictIndex": 26.4,
-        "priceChangeTarget": 61.15318837038847,
+        "priceChangeTarget": 60.61392131431042,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -34632,7 +34632,7 @@ export const PLAYERS = [
         "team": "BRE",
         "position": "MID",
         "price": 5.7,
-        "ownership": 4.1,
+        "ownership": 4.2,
         "points": 73,
         "xG": 2.91,
         "xA": 1.95,
@@ -34640,7 +34640,7 @@ export const PLAYERS = [
         "xA90": 0.14,
         "xGI": 4.86,
         "ictIndex": 87.8,
-        "priceChangeTarget": 60.53328406921609,
+        "priceChangeTarget": 60.79285438606165,
         "setPieceDuty": {
             "pk": false,
             "fk": true,
@@ -34979,7 +34979,7 @@ export const PLAYERS = [
         "team": "BRE",
         "position": "DEF",
         "price": 4.7,
-        "ownership": 6.1,
+        "ownership": 6.2,
         "points": 68,
         "xG": 1.42,
         "xA": 0.54,
@@ -34987,7 +34987,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 1.96,
         "ictIndex": 54.2,
-        "priceChangeTarget": 69.17834476295948,
+        "priceChangeTarget": 70.45331014240679,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -35334,7 +35334,7 @@ export const PLAYERS = [
         "xA90": 0.1,
         "xGI": 2.5,
         "ictIndex": 46.8,
-        "priceChangeTarget": 43.66936365624316,
+        "priceChangeTarget": 44.20794695622928,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -35681,7 +35681,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -93.22033898305084,
+        "priceChangeTarget": -93.65079365079364,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -36028,7 +36028,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.16,
         "ictIndex": 9.8,
-        "priceChangeTarget": -75.60975609756098,
+        "priceChangeTarget": -75,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -36375,7 +36375,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -3.225806451612903,
+        "priceChangeTarget": 2.857142857142857,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -36723,7 +36723,7 @@ export const PLAYERS = [
         "xA90": 0.16,
         "xGI": 0.64,
         "ictIndex": 13.6,
-        "priceChangeTarget": -98.62700228832952,
+        "priceChangeTarget": -98.78048780487805,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -37070,7 +37070,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 4.6,
         "ictIndex": 57.5,
-        "priceChangeTarget": -83.19430315361139,
+        "priceChangeTarget": -83.10292985222397,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -37417,7 +37417,7 @@ export const PLAYERS = [
         "xA90": 0.15,
         "xGI": 4.1,
         "ictIndex": 63.2,
-        "priceChangeTarget": 94.76298663791444,
+        "priceChangeTarget": 94.60719716168272,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -37764,7 +37764,7 @@ export const PLAYERS = [
         "xA90": 0.3,
         "xGI": 3.15,
         "ictIndex": 58.3,
-        "priceChangeTarget": 8.273748723186927,
+        "priceChangeTarget": 9.48905109489051,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -38111,7 +38111,7 @@ export const PLAYERS = [
         "xA90": 0.2,
         "xGI": 1.12,
         "ictIndex": 24.5,
-        "priceChangeTarget": 5.88235294117647,
+        "priceChangeTarget": 0.9174311926605505,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -38458,7 +38458,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 1.59,
         "ictIndex": 58.3,
-        "priceChangeTarget": -33.26646606486125,
+        "priceChangeTarget": -31.020408163265305,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -39152,7 +39152,7 @@ export const PLAYERS = [
         "xA90": 2.16,
         "xGI": 1.78,
         "ictIndex": 18.6,
-        "priceChangeTarget": -17.857142857142858,
+        "priceChangeTarget": -14.754098360655737,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -39499,7 +39499,7 @@ export const PLAYERS = [
         "xA90": 0.15,
         "xGI": 1.19,
         "ictIndex": 26.1,
-        "priceChangeTarget": 2.3157894736842106,
+        "priceChangeTarget": 0.7434944237918215,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -39846,7 +39846,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 40,
+        "priceChangeTarget": 33.33333333333333,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -40185,7 +40185,7 @@ export const PLAYERS = [
         "team": "BRE",
         "position": "MID",
         "price": 5.9,
-        "ownership": 0.4,
+        "ownership": 0.5,
         "points": 56,
         "xG": 3.33,
         "xA": 1.29,
@@ -40193,7 +40193,7 @@ export const PLAYERS = [
         "xA90": 0.12,
         "xGI": 4.62,
         "ictIndex": 76.9,
-        "priceChangeTarget": 54.6620621608288,
+        "priceChangeTarget": 54.73592317765168,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -40532,7 +40532,7 @@ export const PLAYERS = [
         "team": "BRE",
         "position": "FWD",
         "price": 7.8,
-        "ownership": 8.3,
+        "ownership": 8.4,
         "points": 46,
         "xG": 6.27,
         "xA": 1.52,
@@ -40540,7 +40540,7 @@ export const PLAYERS = [
         "xA90": 0.13,
         "xGI": 7.79,
         "ictIndex": 61.9,
-        "priceChangeTarget": 87.78721231490762,
+        "priceChangeTarget": 87.85192124324595,
         "setPieceDuty": {
             "pk": true,
             "fk": false,
@@ -40887,7 +40887,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -80.8411214953271,
+        "priceChangeTarget": -81.85567010309278,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -41234,7 +41234,7 @@ export const PLAYERS = [
         "xA90": 0.13,
         "xGI": 1.1,
         "ictIndex": 23.6,
-        "priceChangeTarget": -93.45238095238095,
+        "priceChangeTarget": -92.43243243243244,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -41581,7 +41581,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 1.59,
         "ictIndex": 37.5,
-        "priceChangeTarget": -71.62928938124831,
+        "priceChangeTarget": -71.80469123982766,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -41928,7 +41928,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 0.4,
         "ictIndex": 13.1,
-        "priceChangeTarget": 10.822510822510822,
+        "priceChangeTarget": 11.11111111111111,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -42275,7 +42275,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -19.101123595505616,
+        "priceChangeTarget": -16.831683168316832,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -42622,7 +42622,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 13.432835820895523,
+        "priceChangeTarget": 17.94871794871795,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -42970,7 +42970,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 8.67579908675799,
+        "priceChangeTarget": 9.9601593625498,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -43318,7 +43318,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.23,
         "ictIndex": 36.6,
-        "priceChangeTarget": 60.659875597223476,
+        "priceChangeTarget": 61.65173672255825,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -43665,7 +43665,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -31.235841933048075,
+        "priceChangeTarget": -33.073593073593074,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -44012,7 +44012,7 @@ export const PLAYERS = [
         "xA90": 0.09,
         "xGI": 1.11,
         "ictIndex": 36.8,
-        "priceChangeTarget": 27.90102389078498,
+        "priceChangeTarget": 28.768115942028988,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -44353,13 +44353,13 @@ export const PLAYERS = [
         "price": 4.5,
         "ownership": 0.6,
         "points": 62,
-        "xG": 0.19,
-        "xA": 1.63,
+        "xG": 0.18,
+        "xA": 1.64,
         "xG90": 0.02,
         "xA90": 0.14,
         "xGI": 1.82,
         "ictIndex": 48,
-        "priceChangeTarget": 38.4375,
+        "priceChangeTarget": 42.673521850899746,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -44396,7 +44396,7 @@ export const PLAYERS = [
                 "opp": "COV",
                 "loc": "A",
                 "diff": 2,
-                "actualPts": 14
+                "actualPts": 12
             },
             {
                 "gw": 5,
@@ -44698,15 +44698,15 @@ export const PLAYERS = [
         "team": "BHA",
         "position": "DEF",
         "price": 5.8,
-        "ownership": 54.4,
+        "ownership": 54.5,
         "points": 105,
-        "xG": 4.02,
+        "xG": 4.04,
         "xA": 3.15,
         "xG90": 0.28,
         "xA90": 0.22,
-        "xGI": 7.17,
+        "xGI": 7.19,
         "ictIndex": 98.8,
-        "priceChangeTarget": 77.02298184627269,
+        "priceChangeTarget": 79.34651234251767,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -45053,7 +45053,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.26,
         "ictIndex": 30.9,
-        "priceChangeTarget": -98.66666666666667,
+        "priceChangeTarget": -98.62068965517241,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -45400,7 +45400,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -31.57894736842105,
+        "priceChangeTarget": -26.82926829268293,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -46094,7 +46094,7 @@ export const PLAYERS = [
         "xA90": 0.1,
         "xGI": 1.36,
         "ictIndex": 22.5,
-        "priceChangeTarget": -36.0655737704918,
+        "priceChangeTarget": -36.80297397769517,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -46441,7 +46441,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.04,
         "ictIndex": 2.6,
-        "priceChangeTarget": -13.636363636363635,
+        "priceChangeTarget": -12.121212121212121,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -46788,7 +46788,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -28.57142857142857,
+        "priceChangeTarget": -25,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -47135,7 +47135,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.98,
         "ictIndex": 3.1,
-        "priceChangeTarget": 33.33333333333333,
+        "priceChangeTarget": 35.294117647058826,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -47477,13 +47477,13 @@ export const PLAYERS = [
         "price": 5.8,
         "ownership": 0.6,
         "points": 91,
-        "xG": 3.94,
-        "xA": 0.37,
+        "xG": 3.93,
+        "xA": 0.38,
         "xG90": 0.85,
         "xA90": 0.08,
         "xGI": 4.31,
         "ictIndex": 34.3,
-        "priceChangeTarget": -26.08695652173913,
+        "priceChangeTarget": -26.673132880698354,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -47824,13 +47824,13 @@ export const PLAYERS = [
         "price": 6.4,
         "ownership": 49.7,
         "points": 100,
-        "xG": 4.56,
-        "xA": 4.3,
+        "xG": 4.57,
+        "xA": 4.29,
         "xG90": 0.29,
         "xA90": 0.27,
         "xGI": 8.86,
         "ictIndex": 137.9,
-        "priceChangeTarget": 38.1962789376509,
+        "priceChangeTarget": 40.22529160526513,
         "setPieceDuty": {
             "pk": true,
             "fk": true,
@@ -48177,7 +48177,7 @@ export const PLAYERS = [
         "xA90": 0.21,
         "xGI": 2.24,
         "ictIndex": 35.8,
-        "priceChangeTarget": -23.922734026745914,
+        "priceChangeTarget": -26.71957671957672,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -48524,7 +48524,7 @@ export const PLAYERS = [
         "xA90": 0.09,
         "xGI": 0.29,
         "ictIndex": 3.8,
-        "priceChangeTarget": -4.3478260869565215,
+        "priceChangeTarget": -3.79746835443038,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -48863,15 +48863,15 @@ export const PLAYERS = [
         "team": "BHA",
         "position": "MID",
         "price": 5,
-        "ownership": 5.1,
+        "ownership": 5.2,
         "points": 89,
-        "xG": 3.45,
-        "xA": 2.44,
-        "xG90": 0.23,
+        "xG": 3.36,
+        "xA": 2.45,
+        "xG90": 0.22,
         "xA90": 0.16,
-        "xGI": 5.89,
+        "xGI": 5.81,
         "ictIndex": 107.8,
-        "priceChangeTarget": 86.30481848849504,
+        "priceChangeTarget": 87.96074874247547,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -48996,7 +48996,7 @@ export const PLAYERS = [
                 "opp": "EVE",
                 "loc": "H",
                 "diff": 3,
-                "actualPts": 7
+                "actualPts": 4
             },
             {
                 "gw": 16,
@@ -49218,7 +49218,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 25.42361995673805,
+        "priceChangeTarget": -84.21430743463345,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -49560,12 +49560,12 @@ export const PLAYERS = [
         "ownership": 1.6,
         "points": 57,
         "xG": 2.96,
-        "xA": 0.76,
+        "xA": 0.75,
         "xG90": 0.26,
         "xA90": 0.07,
-        "xGI": 3.72,
+        "xGI": 3.71,
         "ictIndex": 59,
-        "priceChangeTarget": -87.85286569717708,
+        "priceChangeTarget": -88.35846940047364,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -49912,7 +49912,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 0.48,
         "ictIndex": 13.5,
-        "priceChangeTarget": -2.73972602739726,
+        "priceChangeTarget": -6.25,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -50606,7 +50606,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -20.307122919485508,
+        "priceChangeTarget": 6.640826546163936,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -50953,7 +50953,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -52.25806451612903,
+        "priceChangeTarget": -49.473684210526315,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -51300,7 +51300,7 @@ export const PLAYERS = [
         "xA90": 0.22,
         "xGI": 0.03,
         "ictIndex": 0.2,
-        "priceChangeTarget": -64.70588235294117,
+        "priceChangeTarget": -55.55555555555556,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -51988,13 +51988,13 @@ export const PLAYERS = [
         "price": 5.4,
         "ownership": 5.4,
         "points": 61,
-        "xG": 3.83,
+        "xG": 3.81,
         "xA": 0.41,
-        "xG90": 0.35,
+        "xG90": 0.34,
         "xA90": 0.04,
-        "xGI": 4.24,
+        "xGI": 4.22,
         "ictIndex": 72.8,
-        "priceChangeTarget": -40.81030002362391,
+        "priceChangeTarget": -42.70480877678663,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -52341,7 +52341,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -36,
+        "priceChangeTarget": -33.33333333333333,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -52682,13 +52682,13 @@ export const PLAYERS = [
         "price": 4.9,
         "ownership": 0.1,
         "points": 108,
-        "xG": 1.16,
+        "xG": 0.98,
         "xA": 0.16,
-        "xG90": 0.19,
+        "xG90": 0.16,
         "xA90": 0.03,
-        "xGI": 1.32,
+        "xGI": 1.14,
         "ictIndex": 16.3,
-        "priceChangeTarget": 17.70573566084788,
+        "priceChangeTarget": 25.213675213675213,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -52745,7 +52745,7 @@ export const PLAYERS = [
             },
             {
                 "gw": 7,
-                "pts": 4,
+                "pts": 3.9,
                 "opp": "CRY",
                 "loc": "H",
                 "diff": 2,
@@ -52781,7 +52781,7 @@ export const PLAYERS = [
                 "opp": "HUL",
                 "loc": "A",
                 "diff": 3,
-                "actualPts": 8
+                "actualPts": 5
             },
             {
                 "gw": 12,
@@ -53013,7 +53013,7 @@ export const PLAYERS = [
         "news": "",
         "status": "a",
         "chanceOfPlaying": 100,
-        "xp10": 37.3,
+        "xp10": 37.2,
         "startProbability": 1,
         "dataConfidence": "medium",
         "historicalStartRate": 0.9877777777777779,
@@ -53027,7 +53027,7 @@ export const PLAYERS = [
         "team": "BHA",
         "position": "DEF",
         "price": 5.6,
-        "ownership": 14.6,
+        "ownership": 14.7,
         "points": 95,
         "xG": 1.58,
         "xA": 0.45,
@@ -53035,7 +53035,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 2.03,
         "ictIndex": 56.4,
-        "priceChangeTarget": 51.84424992453969,
+        "priceChangeTarget": 50.2707205331112,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -53382,7 +53382,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.42,
         "ictIndex": 0.4,
-        "priceChangeTarget": -1.3289036544850499,
+        "priceChangeTarget": -3.9764359351988214,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -53724,12 +53724,12 @@ export const PLAYERS = [
         "ownership": 0,
         "points": 1,
         "xG": 0.05,
-        "xA": 0.12,
+        "xA": 0.13,
         "xG90": 0.08,
-        "xA90": 0.19,
-        "xGI": 0.17,
+        "xA90": 0.21,
+        "xGI": 0.18,
         "ictIndex": 5.1,
-        "priceChangeTarget": -20,
+        "priceChangeTarget": -16.666666666666664,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -54077,7 +54077,7 @@ export const PLAYERS = [
         "xA90": 0.17,
         "xGI": 2.08,
         "ictIndex": 34.1,
-        "priceChangeTarget": -96.64363277393879,
+        "priceChangeTarget": -96.7318354245696,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -54424,7 +54424,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 0.2,
         "ictIndex": 9.9,
-        "priceChangeTarget": -35.2112676056338,
+        "priceChangeTarget": -38.095238095238095,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -54771,7 +54771,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 24.75837108058441,
+        "priceChangeTarget": -98.96541555354696,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -55118,7 +55118,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 1.17,
         "ictIndex": 30.6,
-        "priceChangeTarget": 23.270440251572328,
+        "priceChangeTarget": 26.881720430107524,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -55437,7 +55437,7 @@ export const PLAYERS = [
         "saves90": 0,
         "goalsConceded": 4,
         "goalsConceded90": 0.4,
-        "dcPer90": 9.1,
+        "dcPer90": 9.2,
         "transferredThisSeason": false,
         "oldTeam": null,
         "news": "",
@@ -55465,7 +55465,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -41.17647058823529,
+        "priceChangeTarget": -36.84210526315789,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -55812,7 +55812,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 10.144927536231885,
+        "priceChangeTarget": 6.172839506172839,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -56160,7 +56160,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.04,
         "ictIndex": 34.2,
-        "priceChangeTarget": 72.7627584212809,
+        "priceChangeTarget": 72.26315109215459,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -56507,7 +56507,7 @@ export const PLAYERS = [
         "xA90": 0.15,
         "xGI": 6.08,
         "ictIndex": 118.7,
-        "priceChangeTarget": 53.523346562102425,
+        "priceChangeTarget": 53.262355104864426,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -56854,7 +56854,7 @@ export const PLAYERS = [
         "xA90": 0.09,
         "xGI": 1.13,
         "ictIndex": 35.7,
-        "priceChangeTarget": -76.06177606177607,
+        "priceChangeTarget": -75.80275229357798,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -57201,7 +57201,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 0.58,
         "ictIndex": 14.5,
-        "priceChangeTarget": 27.119938884644768,
+        "priceChangeTarget": 27.471029311520105,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -57895,7 +57895,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -88.349843831053,
+        "priceChangeTarget": -75.69004084845679,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -58242,7 +58242,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 0.59,
         "ictIndex": 14.8,
-        "priceChangeTarget": -96.51056014692378,
+        "priceChangeTarget": -96.51162790697676,
         "setPieceDuty": {
             "pk": false,
             "fk": true,
@@ -58936,7 +58936,7 @@ export const PLAYERS = [
         "xA90": 0.1,
         "xGI": 0.66,
         "ictIndex": 19.8,
-        "priceChangeTarget": -10.018214936247723,
+        "priceChangeTarget": -10.666666666666668,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -59283,7 +59283,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.32,
         "ictIndex": 22.8,
-        "priceChangeTarget": -2.42914979757085,
+        "priceChangeTarget": -5.244755244755245,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -59630,7 +59630,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 4.998090047174969,
+        "priceChangeTarget": -100,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -59977,7 +59977,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 0.24,
         "ictIndex": 17.8,
-        "priceChangeTarget": -97.0674486803519,
+        "priceChangeTarget": -96.8,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -60324,7 +60324,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 2,
         "ictIndex": 42.9,
-        "priceChangeTarget": 78.97584541062803,
+        "priceChangeTarget": 79.21061585573325,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -61018,7 +61018,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.33,
         "ictIndex": 33.2,
-        "priceChangeTarget": 70.56094474905103,
+        "priceChangeTarget": 70.88748607500929,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -61365,7 +61365,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.3,
         "ictIndex": 9.7,
-        "priceChangeTarget": 56.875508543531325,
+        "priceChangeTarget": 56.66429080541696,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -61712,7 +61712,7 @@ export const PLAYERS = [
         "xA90": 0.12,
         "xGI": 5.3,
         "ictIndex": 111.1,
-        "priceChangeTarget": 25.451092117758783,
+        "priceChangeTarget": 25.258266446484118,
         "setPieceDuty": {
             "pk": true,
             "fk": false,
@@ -62050,8 +62050,8 @@ export const PLAYERS = [
         "web_name": "Neto",
         "team": "CHE",
         "position": "MID",
-        "price": 6.5,
-        "ownership": 5.2,
+        "price": 6.6,
+        "ownership": 5.3,
         "points": 71,
         "xG": 2.03,
         "xA": 2.59,
@@ -62059,7 +62059,7 @@ export const PLAYERS = [
         "xA90": 0.21,
         "xGI": 4.62,
         "ictIndex": 103,
-        "priceChangeTarget": 76.66616405307599,
+        "priceChangeTarget": 76.87440579615121,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -62406,7 +62406,7 @@ export const PLAYERS = [
         "xA90": 0.27,
         "xGI": 1.51,
         "ictIndex": 42.3,
-        "priceChangeTarget": -7.172995780590717,
+        "priceChangeTarget": -7.163828537874339,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -62753,7 +62753,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 43.75,
+        "priceChangeTarget": 45.94594594594595,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -63100,7 +63100,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 0.85,
         "ictIndex": 39.1,
-        "priceChangeTarget": 48.613779851770516,
+        "priceChangeTarget": 47.73450893950527,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -63447,7 +63447,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 1.22,
         "ictIndex": 39.6,
-        "priceChangeTarget": -7.913669064748201,
+        "priceChangeTarget": -5.446623093681917,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -64141,7 +64141,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.16,
         "ictIndex": 6.8,
-        "priceChangeTarget": -25.71428571428571,
+        "priceChangeTarget": -29.72972972972973,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -64488,7 +64488,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 3.36,
         "ictIndex": 53.9,
-        "priceChangeTarget": 46.43596986817326,
+        "priceChangeTarget": 45.264065531364515,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -65182,7 +65182,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -13.688212927756654,
+        "priceChangeTarget": -13.705583756345177,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -65529,7 +65529,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 3.14,
         "ictIndex": 32.9,
-        "priceChangeTarget": -93.91703007939171,
+        "priceChangeTarget": -93.89516957862281,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -65876,7 +65876,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.62,
         "ictIndex": 20.7,
-        "priceChangeTarget": 21.07419208010924,
+        "priceChangeTarget": 20.698051948051948,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -66223,7 +66223,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 4.9,
-        "priceChangeTarget": -67.52941176470588,
+        "priceChangeTarget": -68.53448275862068,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -66917,7 +66917,7 @@ export const PLAYERS = [
         "xA90": 0.16,
         "xGI": 0.81,
         "ictIndex": 8.5,
-        "priceChangeTarget": -20.634920634920633,
+        "priceChangeTarget": -17.142857142857142,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -67264,7 +67264,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 0.72,
         "ictIndex": 25.5,
-        "priceChangeTarget": 68.01040312093627,
+        "priceChangeTarget": 68.00920598388953,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -67611,7 +67611,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0.6,
-        "priceChangeTarget": -2.4390243902439024,
+        "priceChangeTarget": -4.3478260869565215,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -67958,7 +67958,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 12.380952380952381,
+        "priceChangeTarget": 9.70464135021097,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -68306,7 +68306,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 28.000000000000004,
+        "priceChangeTarget": 21.428571428571427,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -68654,7 +68654,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.81,
         "ictIndex": 38.7,
-        "priceChangeTarget": -44.751381215469614,
+        "priceChangeTarget": -45.812807881773395,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -69001,7 +69001,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.39,
         "ictIndex": 11.4,
-        "priceChangeTarget": -13.636363636363635,
+        "priceChangeTarget": -11.11111111111111,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -69348,7 +69348,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.03,
         "ictIndex": 35.5,
-        "priceChangeTarget": 23.971260613977794,
+        "priceChangeTarget": 24.71783295711061,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -70042,7 +70042,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -47.25274725274725,
+        "priceChangeTarget": -44.49760765550239,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -70389,7 +70389,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 1.45,
         "ictIndex": 45.4,
-        "priceChangeTarget": -41.80374361883153,
+        "priceChangeTarget": -39.514931529450585,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -71083,7 +71083,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.67,
         "ictIndex": 41.8,
-        "priceChangeTarget": -9.18808278371617,
+        "priceChangeTarget": -8.365584995534386,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -71430,7 +71430,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 1.32,
         "ictIndex": 41.6,
-        "priceChangeTarget": -80.97378277153558,
+        "priceChangeTarget": -81.00263852242745,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -71777,7 +71777,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0.3,
-        "priceChangeTarget": -55.88235294117647,
+        "priceChangeTarget": -57.14285714285714,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -72124,7 +72124,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -17.894736842105264,
+        "priceChangeTarget": -16.19047619047619,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -72471,7 +72471,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0.7,
-        "priceChangeTarget": -48.717948717948715,
+        "priceChangeTarget": -51.11111111111111,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -72818,7 +72818,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -62.857142857142854,
+        "priceChangeTarget": -66.26506024096386,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -73512,7 +73512,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 0.41,
         "ictIndex": 9.4,
-        "priceChangeTarget": 58.49624060150376,
+        "priceChangeTarget": 57.92207792207792,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -73859,7 +73859,7 @@ export const PLAYERS = [
         "xA90": 0.21,
         "xGI": 6.3,
         "ictIndex": 111.9,
-        "priceChangeTarget": -57.96347311498826,
+        "priceChangeTarget": -57.805563105916455,
         "setPieceDuty": {
             "pk": true,
             "fk": false,
@@ -74206,7 +74206,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.63,
         "ictIndex": 25.6,
-        "priceChangeTarget": -27.536231884057973,
+        "priceChangeTarget": -30.76923076923077,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -74553,7 +74553,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 1.79,
         "ictIndex": 37.3,
-        "priceChangeTarget": 39.43089430894309,
+        "priceChangeTarget": 41.92377495462795,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -74900,7 +74900,7 @@ export const PLAYERS = [
         "xA90": 0.1,
         "xGI": 1.01,
         "ictIndex": 18.7,
-        "priceChangeTarget": -69.81132075471697,
+        "priceChangeTarget": -71.9298245614035,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -75247,7 +75247,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -20,
+        "priceChangeTarget": -28.909867565289858,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -75594,7 +75594,7 @@ export const PLAYERS = [
         "xA90": 0.13,
         "xGI": 1.52,
         "ictIndex": 38.2,
-        "priceChangeTarget": 35.55555555555556,
+        "priceChangeTarget": 40,
         "setPieceDuty": {
             "pk": false,
             "fk": true,
@@ -75941,7 +75941,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -77.55102040816327,
+        "priceChangeTarget": -78.6046511627907,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -76289,7 +76289,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 0.57,
         "ictIndex": 12.6,
-        "priceChangeTarget": -88.57142857142857,
+        "priceChangeTarget": -84.61538461538461,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -76975,7 +76975,7 @@ export const PLAYERS = [
         "team": "COV",
         "position": "MID",
         "price": 4.5,
-        "ownership": 0.2,
+        "ownership": 0.1,
         "points": 75,
         "xG": 0,
         "xA": 0,
@@ -77677,7 +77677,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 4.1,
         "ictIndex": 50.1,
-        "priceChangeTarget": 2.4282560706401766,
+        "priceChangeTarget": 3.8135593220338984,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -78024,7 +78024,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.41,
         "ictIndex": 12.2,
-        "priceChangeTarget": 0.33500837520938026,
+        "priceChangeTarget": 0.8902077151335311,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -79065,7 +79065,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 2.95,
         "ictIndex": 29.9,
-        "priceChangeTarget": -87.27272727272727,
+        "priceChangeTarget": -87.8048780487805,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -79412,7 +79412,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.35,
         "ictIndex": 13.6,
-        "priceChangeTarget": -20,
+        "priceChangeTarget": -24.193548387096776,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -79759,7 +79759,7 @@ export const PLAYERS = [
         "xA90": 0.19,
         "xGI": 0.95,
         "ictIndex": 9.7,
-        "priceChangeTarget": 16.923076923076923,
+        "priceChangeTarget": 12,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -80106,7 +80106,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.59,
         "ictIndex": 11.5,
-        "priceChangeTarget": -51.526032315978455,
+        "priceChangeTarget": -51.59235668789809,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -80453,7 +80453,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -25.63176895306859,
+        "priceChangeTarget": -23.46456692913386,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -80800,7 +80800,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 0.86,
         "ictIndex": 26.6,
-        "priceChangeTarget": -58.82352941176471,
+        "priceChangeTarget": -62.16216216216216,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -81147,7 +81147,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 1.16,
         "ictIndex": 45.7,
-        "priceChangeTarget": 17.88756388415673,
+        "priceChangeTarget": 17.964071856287426,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -81494,7 +81494,7 @@ export const PLAYERS = [
         "xA90": 0.16,
         "xGI": 0.41,
         "ictIndex": 6.5,
-        "priceChangeTarget": -15.151515151515152,
+        "priceChangeTarget": -7.6923076923076925,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -81841,7 +81841,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.9,
         "ictIndex": 29.9,
-        "priceChangeTarget": 31.932773109243694,
+        "priceChangeTarget": 32.57575757575758,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -82188,7 +82188,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 37.7,
-        "priceChangeTarget": -11.187214611872145,
+        "priceChangeTarget": -14.37435367114788,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -82535,7 +82535,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 10.7,
-        "priceChangeTarget": -48.10126582278481,
+        "priceChangeTarget": -46.82080924855491,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -82882,7 +82882,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.4,
         "ictIndex": 53,
-        "priceChangeTarget": -55.0321199143469,
+        "priceChangeTarget": -55.51330798479087,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -83229,7 +83229,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.22,
         "ictIndex": 29.6,
-        "priceChangeTarget": -50.79365079365079,
+        "priceChangeTarget": -59.006211180124225,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -83576,7 +83576,7 @@ export const PLAYERS = [
         "xA90": 0.09,
         "xGI": 1.87,
         "ictIndex": 53,
-        "priceChangeTarget": -99.73753280839895,
+        "priceChangeTarget": -99.68163005412289,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -84617,7 +84617,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.22,
         "ictIndex": 10.9,
-        "priceChangeTarget": 37.37373737373738,
+        "priceChangeTarget": 38.18181818181819,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -84964,7 +84964,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 0.01,
         "ictIndex": 0.3,
-        "priceChangeTarget": -86.7298578199052,
+        "priceChangeTarget": -85.02202643171806,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -85311,7 +85311,7 @@ export const PLAYERS = [
         "xA90": 0.11,
         "xGI": 2.24,
         "ictIndex": 55.7,
-        "priceChangeTarget": -57.19298245614035,
+        "priceChangeTarget": -57.2107765451664,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -85658,7 +85658,7 @@ export const PLAYERS = [
         "xA90": 0.21,
         "xGI": 4.92,
         "ictIndex": 76.1,
-        "priceChangeTarget": -7.6650106458481195,
+        "priceChangeTarget": -6.708268330733229,
         "setPieceDuty": {
             "pk": false,
             "fk": true,
@@ -86005,7 +86005,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 0.04,
         "ictIndex": 3.8,
-        "priceChangeTarget": -51.47472950941159,
+        "priceChangeTarget": -51.171006149417764,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -86352,7 +86352,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 1.21,
         "ictIndex": 21.4,
-        "priceChangeTarget": -40,
+        "priceChangeTarget": -37.1900826446281,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -86699,7 +86699,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 2.47,
         "ictIndex": 59,
-        "priceChangeTarget": -81.36511375947995,
+        "priceChangeTarget": -81.12488083889419,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -88087,7 +88087,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -82.14285714285714,
+        "priceChangeTarget": -84.61538461538461,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -88782,7 +88782,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -16.089155904819023,
+        "priceChangeTarget": -48.5769267946107,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -89129,7 +89129,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -53.62318840579711,
+        "priceChangeTarget": -56.16438356164384,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -89476,7 +89476,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 3.17,
         "ictIndex": 42.4,
-        "priceChangeTarget": -49.23215898825654,
+        "priceChangeTarget": -48.984565393988625,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -89823,7 +89823,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 4.98,
         "ictIndex": 44.5,
-        "priceChangeTarget": -39.36731107205624,
+        "priceChangeTarget": -45.767018857830685,
         "setPieceDuty": {
             "pk": true,
             "fk": false,
@@ -90170,7 +90170,7 @@ export const PLAYERS = [
         "xA90": 0.18,
         "xGI": 2.78,
         "ictIndex": 20.1,
-        "priceChangeTarget": -44.41687344913151,
+        "priceChangeTarget": -45.45454545454545,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -90517,7 +90517,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 47.902090877633185,
+        "priceChangeTarget": -96.69503876122403,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -90864,7 +90864,7 @@ export const PLAYERS = [
         "xA90": 0.09,
         "xGI": 1.27,
         "ictIndex": 17.8,
-        "priceChangeTarget": -56.52173913043478,
+        "priceChangeTarget": -61.44578313253012,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -91211,7 +91211,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -76.89873417721519,
+        "priceChangeTarget": -76.19047619047619,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -91558,7 +91558,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.03,
         "ictIndex": 6,
-        "priceChangeTarget": -8.19672131147541,
+        "priceChangeTarget": -14.285714285714285,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -91905,7 +91905,7 @@ export const PLAYERS = [
         "xA90": 0.1,
         "xGI": 2.32,
         "ictIndex": 49.2,
-        "priceChangeTarget": -68.10344827586206,
+        "priceChangeTarget": -68.9922480620155,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -92252,7 +92252,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 0.47,
         "ictIndex": 1.6,
-        "priceChangeTarget": -23.076923076923077,
+        "priceChangeTarget": -28.57142857142857,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -92599,7 +92599,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.01,
         "ictIndex": 6.2,
-        "priceChangeTarget": -82.22222222222221,
+        "priceChangeTarget": -71.42857142857143,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -92946,7 +92946,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.38,
         "ictIndex": 12.1,
-        "priceChangeTarget": -34.45378151260504,
+        "priceChangeTarget": -42.65232974910394,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -93293,7 +93293,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 0.89,
         "ictIndex": 28.5,
-        "priceChangeTarget": -97.24137931034483,
+        "priceChangeTarget": -97.43589743589743,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -93640,7 +93640,7 @@ export const PLAYERS = [
         "xA90": 0.36,
         "xGI": 1.99,
         "ictIndex": 22.2,
-        "priceChangeTarget": 90.21571648690293,
+        "priceChangeTarget": 90.58190380087454,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -94334,7 +94334,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -78.57142857142857,
+        "priceChangeTarget": -78.94736842105263,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -94681,7 +94681,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 1.66,
         "ictIndex": 16.2,
-        "priceChangeTarget": -40.229885057471265,
+        "priceChangeTarget": -40.42553191489361,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -95028,7 +95028,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.13,
         "ictIndex": 33.6,
-        "priceChangeTarget": -35.72383614926461,
+        "priceChangeTarget": -36.60666737671743,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -95375,7 +95375,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 25.38860103626943,
+        "priceChangeTarget": 26.066350710900476,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -95722,7 +95722,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -15.151515151515152,
+        "priceChangeTarget": -11.11111111111111,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -96073,7 +96073,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.39,
         "ictIndex": 40.3,
-        "priceChangeTarget": -18.090374497059734,
+        "priceChangeTarget": -18.474358105819388,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -96420,7 +96420,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 1.45,
         "ictIndex": 65.3,
-        "priceChangeTarget": 22.493720027403516,
+        "priceChangeTarget": 23.324077746925823,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -96767,7 +96767,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.2,
         "ictIndex": 11.3,
-        "priceChangeTarget": -43.5,
+        "priceChangeTarget": -44.97816593886463,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -97114,7 +97114,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.6,
         "ictIndex": 26.2,
-        "priceChangeTarget": -21.478060046189377,
+        "priceChangeTarget": -24.04040404040404,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -97461,7 +97461,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 1.12,
         "ictIndex": 49.6,
-        "priceChangeTarget": -52.95441755768149,
+        "priceChangeTarget": -52.35768385047642,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -98502,7 +98502,7 @@ export const PLAYERS = [
         "xA90": 0.11,
         "xGI": 5,
         "ictIndex": 114.9,
-        "priceChangeTarget": -52.07549354483877,
+        "priceChangeTarget": -52.63477293415596,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -98849,7 +98849,7 @@ export const PLAYERS = [
         "xA90": 0.24,
         "xGI": 2.18,
         "ictIndex": 45.7,
-        "priceChangeTarget": -32.08255159474672,
+        "priceChangeTarget": -35.099337748344375,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -99196,7 +99196,7 @@ export const PLAYERS = [
         "xA90": 0.13,
         "xGI": 2.79,
         "ictIndex": 58,
-        "priceChangeTarget": -46.44444444444444,
+        "priceChangeTarget": -51.52709359605912,
         "setPieceDuty": {
             "pk": false,
             "fk": true,
@@ -99543,7 +99543,7 @@ export const PLAYERS = [
         "xA90": 0.14,
         "xGI": 1.92,
         "ictIndex": 46.8,
-        "priceChangeTarget": -53.06553911205074,
+        "priceChangeTarget": -54.41176470588235,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -99890,7 +99890,7 @@ export const PLAYERS = [
         "xA90": 0.11,
         "xGI": 0.45,
         "ictIndex": 7.5,
-        "priceChangeTarget": -5.88235294117647,
+        "priceChangeTarget": -8.51063829787234,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -100237,7 +100237,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 2.17,
         "ictIndex": 39.9,
-        "priceChangeTarget": -56.63430420711975,
+        "priceChangeTarget": -48.40579710144928,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -100584,7 +100584,7 @@ export const PLAYERS = [
         "xA90": 0.15,
         "xGI": 1.4,
         "ictIndex": 25.6,
-        "priceChangeTarget": 19.26605504587156,
+        "priceChangeTarget": 12.5,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -100931,7 +100931,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.57,
         "ictIndex": 28.3,
-        "priceChangeTarget": 25.71428571428571,
+        "priceChangeTarget": 24.324324324324326,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -101278,7 +101278,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 0.73,
         "ictIndex": 30.7,
-        "priceChangeTarget": -70.4225352112676,
+        "priceChangeTarget": -68.35443037974683,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -101972,7 +101972,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 9.86,
         "ictIndex": 106.2,
-        "priceChangeTarget": -2.4239275306661847,
+        "priceChangeTarget": -2.842653671678453,
         "setPieceDuty": {
             "pk": true,
             "fk": false,
@@ -102319,7 +102319,7 @@ export const PLAYERS = [
         "xA90": 0.18,
         "xGI": 0.81,
         "ictIndex": 19.2,
-        "priceChangeTarget": -89.19514884233737,
+        "priceChangeTarget": -89.26174496644296,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -102657,7 +102657,7 @@ export const PLAYERS = [
         "web_name": "Graham",
         "team": "EVE",
         "position": "MID",
-        "price": 4.4,
+        "price": 4.3,
         "ownership": 0.1,
         "points": 0,
         "xG": 0,
@@ -102666,7 +102666,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -44.34782608695652,
+        "priceChangeTarget": -42.1875,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -103014,7 +103014,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 69.47040498442367,
+        "priceChangeTarget": 69.31927133269416,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -103361,7 +103361,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 34.7,
-        "priceChangeTarget": -22.66934942991281,
+        "priceChangeTarget": -24.349881796690305,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -103708,7 +103708,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -92.31824417009602,
+        "priceChangeTarget": -92.69183922046284,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -104410,7 +104410,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.15,
         "ictIndex": 10.1,
-        "priceChangeTarget": 7.423580786026202,
+        "priceChangeTarget": 8.571428571428571,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -104749,7 +104749,7 @@ export const PLAYERS = [
         "team": "FUL",
         "position": "DEF",
         "price": 4.3,
-        "ownership": 1.1,
+        "ownership": 1,
         "points": 40,
         "xG": 0.47,
         "xA": 0.93,
@@ -104757,7 +104757,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 1.4,
         "ictIndex": 54.6,
-        "priceChangeTarget": -98.82451721242653,
+        "priceChangeTarget": -98.94657637321295,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -105104,7 +105104,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.04,
         "ictIndex": 6.6,
-        "priceChangeTarget": -21.21212121212121,
+        "priceChangeTarget": -24.324324324324326,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -105451,7 +105451,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 0.73,
         "ictIndex": 32.7,
-        "priceChangeTarget": 8.333333333333332,
+        "priceChangeTarget": 4.7272727272727275,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -105798,7 +105798,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.64,
         "ictIndex": 40.1,
-        "priceChangeTarget": -19.329073482428115,
+        "priceChangeTarget": -20.198440822111976,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -106145,7 +106145,7 @@ export const PLAYERS = [
         "xA90": 0.1,
         "xGI": 1.79,
         "ictIndex": 39.2,
-        "priceChangeTarget": -87.33986435568953,
+        "priceChangeTarget": -86.01864181091877,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -106492,7 +106492,7 @@ export const PLAYERS = [
         "xA90": 0.24,
         "xGI": 4.96,
         "ictIndex": 83.6,
-        "priceChangeTarget": -73.14390467461045,
+        "priceChangeTarget": -72.45313773431133,
         "setPieceDuty": {
             "pk": false,
             "fk": true,
@@ -106839,7 +106839,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.08,
         "ictIndex": 4,
-        "priceChangeTarget": -80.24691358024691,
+        "priceChangeTarget": -79.54545454545455,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -107186,7 +107186,7 @@ export const PLAYERS = [
         "xA90": 0.17,
         "xGI": 0.75,
         "ictIndex": 14.7,
-        "priceChangeTarget": -7.936507936507936,
+        "priceChangeTarget": -13.432835820895523,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -107533,7 +107533,7 @@ export const PLAYERS = [
         "xA90": 0.2,
         "xGI": 3.89,
         "ictIndex": 68.5,
-        "priceChangeTarget": -97.93103448275862,
+        "priceChangeTarget": -97.80907668231612,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -107884,7 +107884,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 2.25,
         "ictIndex": 57.4,
-        "priceChangeTarget": -32.142857142857146,
+        "priceChangeTarget": -33.48519362186788,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -108231,7 +108231,7 @@ export const PLAYERS = [
         "xA90": 0.2,
         "xGI": 0.4,
         "ictIndex": 15,
-        "priceChangeTarget": 66.66666666666666,
+        "priceChangeTarget": 71.42857142857143,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -108578,7 +108578,7 @@ export const PLAYERS = [
         "xA90": 0.12,
         "xGI": 3.77,
         "ictIndex": 70.9,
-        "priceChangeTarget": -99.36979518343462,
+        "priceChangeTarget": -99.35768767563228,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -108929,7 +108929,7 @@ export const PLAYERS = [
         "xA90": 0.12,
         "xGI": 0.98,
         "ictIndex": 27,
-        "priceChangeTarget": -96.38009049773756,
+        "priceChangeTarget": -96.66666666666667,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -109276,7 +109276,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 7.602905569007263,
+        "priceChangeTarget": 8.003518029903255,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -109623,7 +109623,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 3.22,
         "ictIndex": 48.3,
-        "priceChangeTarget": -28.072482829168493,
+        "priceChangeTarget": -26.57634184471079,
         "setPieceDuty": {
             "pk": true,
             "fk": false,
@@ -109970,7 +109970,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 5.675296518301237,
+        "priceChangeTarget": 7.690590467686126,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -110317,7 +110317,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 5.59,
         "ictIndex": 44.6,
-        "priceChangeTarget": -78.86720609233699,
+        "priceChangeTarget": -78.90724269377382,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -110664,7 +110664,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 1.48,
         "ictIndex": 23.8,
-        "priceChangeTarget": -46.34146341463415,
+        "priceChangeTarget": -48.45360824742268,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -111011,7 +111011,7 @@ export const PLAYERS = [
         "xA90": 0.12,
         "xGI": 2.46,
         "ictIndex": 56.6,
-        "priceChangeTarget": -84.61538461538461,
+        "priceChangeTarget": -85.96491228070175,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -111354,7 +111354,7 @@ export const PLAYERS = [
         "team": "FUL",
         "position": "DEF",
         "price": 4,
-        "ownership": 0.1,
+        "ownership": 0,
         "points": 0,
         "xG": 0,
         "xA": 0,
@@ -111709,7 +111709,7 @@ export const PLAYERS = [
         "xA90": 0.81,
         "xGI": 0.27,
         "ictIndex": 3,
-        "priceChangeTarget": -80.76923076923077,
+        "priceChangeTarget": -80.34682080924856,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -112057,7 +112057,7 @@ export const PLAYERS = [
         "xA90": 0.14,
         "xGI": 1.05,
         "ictIndex": 14.1,
-        "priceChangeTarget": -52.94117647058824,
+        "priceChangeTarget": -44.44444444444444,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -112404,7 +112404,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 0.03,
         "ictIndex": 0.9,
-        "priceChangeTarget": -14.285714285714285,
+        "priceChangeTarget": -25,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -112752,7 +112752,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.92,
         "ictIndex": 38.8,
-        "priceChangeTarget": -70.95238095238095,
+        "priceChangeTarget": -70.41036717062636,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -113099,7 +113099,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 44.26229508196721,
+        "priceChangeTarget": 40,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -113446,7 +113446,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 63.63636363636363,
+        "priceChangeTarget": 63.1578947368421,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -113794,7 +113794,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.68,
         "ictIndex": 14.4,
-        "priceChangeTarget": -92.72727272727272,
+        "priceChangeTarget": -93.65079365079364,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -114141,7 +114141,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -65.05139500734214,
+        "priceChangeTarget": -64.42687747035573,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -114488,7 +114488,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 3.3707865168539324,
+        "priceChangeTarget": 0.9900990099009901,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -115529,7 +115529,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.55,
         "ictIndex": 33.2,
-        "priceChangeTarget": -33.90591966173361,
+        "priceChangeTarget": -33.63239015412928,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -115876,7 +115876,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -4.864864864864865,
+        "priceChangeTarget": -3.4482758620689653,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -116223,7 +116223,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 1.22,
         "ictIndex": 41.8,
-        "priceChangeTarget": 8.502743663443951,
+        "priceChangeTarget": 8.39919132512406,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -116570,7 +116570,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.49,
         "ictIndex": 18,
-        "priceChangeTarget": 1.8359853121175032,
+        "priceChangeTarget": 3.767491926803014,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -117264,7 +117264,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 0.85,
         "ictIndex": 36.5,
-        "priceChangeTarget": -98.76040375420577,
+        "priceChangeTarget": -98.73657612128869,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -117958,7 +117958,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 1.5873015873015872,
+        "priceChangeTarget": -0.7194244604316548,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -118305,7 +118305,7 @@ export const PLAYERS = [
         "xA90": 0.16,
         "xGI": 0.06,
         "ictIndex": 0.6,
-        "priceChangeTarget": -14.035087719298245,
+        "priceChangeTarget": -11.811023622047244,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -118644,7 +118644,7 @@ export const PLAYERS = [
         "team": "HUL",
         "position": "MID",
         "price": 5,
-        "ownership": 6.9,
+        "ownership": 6.8,
         "points": 70,
         "xG": 3.31,
         "xA": 1.53,
@@ -118652,7 +118652,7 @@ export const PLAYERS = [
         "xA90": 0.13,
         "xGI": 4.84,
         "ictIndex": 81.6,
-        "priceChangeTarget": -75.47623742851508,
+        "priceChangeTarget": -74.97183891861448,
         "setPieceDuty": {
             "pk": false,
             "fk": true,
@@ -119346,7 +119346,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -60.78431372549019,
+        "priceChangeTarget": -60.94276094276094,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -119693,7 +119693,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.48,
         "ictIndex": 21.5,
-        "priceChangeTarget": 40.654205607476634,
+        "priceChangeTarget": 40.26776519052523,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -120040,7 +120040,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 1.92,
         "ictIndex": 54.4,
-        "priceChangeTarget": -22.259212489955228,
+        "priceChangeTarget": -21.854170874570794,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -120387,7 +120387,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 43.9445359664156,
+        "priceChangeTarget": 98.74288398299836,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -120734,7 +120734,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -3.225806451612903,
+        "priceChangeTarget": -5.88235294117647,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -121081,7 +121081,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 13.141169188446298,
+        "priceChangeTarget": 46.49255889097907,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -121428,7 +121428,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -5.757729681140233,
+        "priceChangeTarget": 37.17083730252705,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -121766,7 +121766,7 @@ export const PLAYERS = [
         "web_name": "McBurnie",
         "team": "HUL",
         "position": "FWD",
-        "price": 5.6,
+        "price": 5.5,
         "ownership": 2.6,
         "points": 73,
         "xG": 5.22,
@@ -121775,7 +121775,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 5.63,
         "ictIndex": 84.9,
-        "priceChangeTarget": -95.44047488983576,
+        "priceChangeTarget": -95.42116059022034,
         "setPieceDuty": {
             "pk": true,
             "fk": false,
@@ -122469,7 +122469,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -6.666666666666667,
+        "priceChangeTarget": -12.5,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -123511,7 +123511,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 1.33,
         "ictIndex": 13.9,
-        "priceChangeTarget": -54.14591256910053,
+        "priceChangeTarget": -1.5377661101899491,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -123858,7 +123858,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -20.49963262307127,
+        "priceChangeTarget": -20.185307743216413,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -124205,7 +124205,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.01,
         "ictIndex": 5.1,
-        "priceChangeTarget": -40,
+        "priceChangeTarget": -45.45454545454545,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -124552,7 +124552,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 52.8,
-        "priceChangeTarget": 49.834430480750044,
+        "priceChangeTarget": 47.99188929600513,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -124899,7 +124899,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.14,
         "ictIndex": 2,
-        "priceChangeTarget": -23.636363636363637,
+        "priceChangeTarget": -27.586206896551722,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -125237,7 +125237,7 @@ export const PLAYERS = [
         "web_name": "Stroud",
         "team": "HUL",
         "position": "MID",
-        "price": 4.9,
+        "price": 4.8,
         "ownership": 0.1,
         "points": 3,
         "xG": 0.18,
@@ -125246,7 +125246,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.5,
         "ictIndex": 21.2,
-        "priceChangeTarget": -95.1219512195122,
+        "priceChangeTarget": -93.18181818181817,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -125593,7 +125593,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.08,
         "ictIndex": 15.6,
-        "priceChangeTarget": -30.17751479289941,
+        "priceChangeTarget": -31.413612565445025,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -125932,7 +125932,7 @@ export const PLAYERS = [
         "team": "HUL",
         "position": "DEF",
         "price": 4.1,
-        "ownership": 4.3,
+        "ownership": 4.4,
         "points": 64,
         "xG": 0.71,
         "xA": 0.01,
@@ -125940,7 +125940,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.72,
         "ictIndex": 39.8,
-        "priceChangeTarget": 33.114035087719294,
+        "priceChangeTarget": 33.32415312586065,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -126287,7 +126287,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 0.52,
         "ictIndex": 19,
-        "priceChangeTarget": 23.214285714285715,
+        "priceChangeTarget": 22.58064516129032,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -126634,7 +126634,7 @@ export const PLAYERS = [
         "xA90": 0.25,
         "xGI": 2.03,
         "ictIndex": 28.8,
-        "priceChangeTarget": -36.58536585365854,
+        "priceChangeTarget": -40.909090909090914,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -126981,7 +126981,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.26,
         "ictIndex": 1.4,
-        "priceChangeTarget": 79.43661971830987,
+        "priceChangeTarget": 79.42998760842627,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -127328,7 +127328,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.01,
         "ictIndex": 1.9,
-        "priceChangeTarget": 11.524163568773234,
+        "priceChangeTarget": 7.849829351535837,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -127675,7 +127675,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.13,
         "ictIndex": 12,
-        "priceChangeTarget": -18.0327868852459,
+        "priceChangeTarget": -18.248175182481752,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -128022,7 +128022,7 @@ export const PLAYERS = [
         "xA90": 0.12,
         "xGI": 1.68,
         "ictIndex": 36.4,
-        "priceChangeTarget": -4.313725490196078,
+        "priceChangeTarget": -8.450704225352112,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -128369,7 +128369,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 0.01,
         "ictIndex": 0.4,
-        "priceChangeTarget": -39.130434782608695,
+        "priceChangeTarget": -28.000000000000004,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -128716,7 +128716,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.76,
         "ictIndex": 35.2,
-        "priceChangeTarget": -46.350774758589715,
+        "priceChangeTarget": -45.847241311604165,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -129063,7 +129063,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 0.54,
         "ictIndex": 31.3,
-        "priceChangeTarget": -27.27272727272727,
+        "priceChangeTarget": -36.708860759493675,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -129410,7 +129410,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.04,
         "ictIndex": 30.5,
-        "priceChangeTarget": -9.923664122137405,
+        "priceChangeTarget": -10.264900662251655,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -129757,7 +129757,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -82.58064516129032,
+        "priceChangeTarget": -82.89719626168224,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -130104,7 +130104,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -66.79245283018868,
+        "priceChangeTarget": -66.12377850162866,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -130451,7 +130451,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.04,
         "ictIndex": 2.5,
-        "priceChangeTarget": 1.4344262295081966,
+        "priceChangeTarget": 0.17857142857142858,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -130798,7 +130798,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.97,
         "ictIndex": 59.1,
-        "priceChangeTarget": -73.6318407960199,
+        "priceChangeTarget": -71.4160455940377,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -131117,7 +131117,7 @@ export const PLAYERS = [
         "saves90": 0,
         "goalsConceded": 35,
         "goalsConceded90": 2.19,
-        "dcPer90": 9.5,
+        "dcPer90": 9.44,
         "transferredThisSeason": false,
         "oldTeam": null,
         "news": "",
@@ -131145,7 +131145,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 2.84,
         "ictIndex": 67.7,
-        "priceChangeTarget": -88.68681801078641,
+        "priceChangeTarget": -90.15494887741119,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -131492,7 +131492,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.21,
         "ictIndex": 16.3,
-        "priceChangeTarget": 23.817359111476758,
+        "priceChangeTarget": 24.140453547915143,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -132186,7 +132186,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 1.2,
-        "priceChangeTarget": -96.53846153846153,
+        "priceChangeTarget": -96.1335676625659,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -132533,7 +132533,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 0.12,
         "ictIndex": 6.6,
-        "priceChangeTarget": -28.35820895522388,
+        "priceChangeTarget": -36,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -132880,7 +132880,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.05,
         "ictIndex": 7,
-        "priceChangeTarget": 50,
+        "priceChangeTarget": 33.33333333333333,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -133199,7 +133199,7 @@ export const PLAYERS = [
         "saves90": 0,
         "goalsConceded": 0,
         "goalsConceded90": 2.73,
-        "dcPer90": 11.82,
+        "dcPer90": 12.27,
         "transferredThisSeason": false,
         "oldTeam": null,
         "news": "",
@@ -133574,7 +133574,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 2.7777777777777777,
+        "priceChangeTarget": 3.614457831325301,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -133921,7 +133921,7 @@ export const PLAYERS = [
         "xA90": 0.15,
         "xGI": 2.1,
         "ictIndex": 41.1,
-        "priceChangeTarget": -56.25,
+        "priceChangeTarget": -53.98230088495575,
         "setPieceDuty": {
             "pk": true,
             "fk": false,
@@ -134268,7 +134268,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 56.51739931473551,
+        "priceChangeTarget": -83.4792430767886,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -134609,13 +134609,13 @@ export const PLAYERS = [
         "price": 5.3,
         "ownership": 0.1,
         "points": 27,
-        "xG": 1.03,
+        "xG": 1.05,
         "xA": 2.06,
         "xG90": 0.1,
         "xA90": 0.19,
-        "xGI": 3.09,
+        "xGI": 3.11,
         "ictIndex": 52.4,
-        "priceChangeTarget": -48.888888888888886,
+        "priceChangeTarget": -50.476190476190474,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -134962,7 +134962,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 3.73,
         "ictIndex": 43.1,
-        "priceChangeTarget": -81.235234559568,
+        "priceChangeTarget": -80.94678035871803,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -135656,7 +135656,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.37,
         "ictIndex": 17.1,
-        "priceChangeTarget": -77.77777777777779,
+        "priceChangeTarget": -70,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -136350,7 +136350,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 1.4,
         "ictIndex": 7.7,
-        "priceChangeTarget": -43.09623430962343,
+        "priceChangeTarget": -44.457978075517666,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -136697,7 +136697,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.1,
         "ictIndex": 2,
-        "priceChangeTarget": -39.08256880733945,
+        "priceChangeTarget": -38.285714285714285,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -137391,7 +137391,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.05,
         "ictIndex": 1.4,
-        "priceChangeTarget": 30.944625407166125,
+        "priceChangeTarget": 31.200575125808772,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -137738,7 +137738,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.1,
         "ictIndex": 0,
-        "priceChangeTarget": -11.11111111111111,
+        "priceChangeTarget": -20,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -138426,13 +138426,13 @@ export const PLAYERS = [
         "price": 5.1,
         "ownership": 0.1,
         "points": 2,
-        "xG": 1.9,
+        "xG": 1.82,
         "xA": 0.08,
-        "xG90": 0.26,
+        "xG90": 0.25,
         "xA90": 0.01,
-        "xGI": 1.98,
+        "xGI": 1.9,
         "ictIndex": 22.6,
-        "priceChangeTarget": -64.61538461538461,
+        "priceChangeTarget": -66.44295302013423,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -138779,7 +138779,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.01,
         "ictIndex": 10.3,
-        "priceChangeTarget": -2.247191011235955,
+        "priceChangeTarget": -0.7334963325183375,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -139126,7 +139126,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.76,
         "ictIndex": 32.8,
-        "priceChangeTarget": -19.07514450867052,
+        "priceChangeTarget": -15.577889447236181,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -139473,7 +139473,7 @@ export const PLAYERS = [
         "xA90": 0.22,
         "xGI": 5.94,
         "ictIndex": 78.6,
-        "priceChangeTarget": -69.99680817108202,
+        "priceChangeTarget": -69.00767699744101,
         "setPieceDuty": {
             "pk": false,
             "fk": true,
@@ -139820,7 +139820,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 0.88,
         "ictIndex": 39.1,
-        "priceChangeTarget": -70.54794520547945,
+        "priceChangeTarget": -68.80552813425469,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -140505,7 +140505,7 @@ export const PLAYERS = [
         "web_name": "Palacios",
         "team": "IPS",
         "position": "MID",
-        "price": 5,
+        "price": 4.9,
         "ownership": 0,
         "points": 75,
         "xG": 0.02,
@@ -140514,7 +140514,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 0.46,
         "ictIndex": 33.7,
-        "priceChangeTarget": -90.54054054054053,
+        "priceChangeTarget": -91.71597633136095,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -140861,7 +140861,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 2.14,
         "ictIndex": 28.9,
-        "priceChangeTarget": -19.298245614035086,
+        "priceChangeTarget": -19.597989949748744,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -141208,7 +141208,7 @@ export const PLAYERS = [
         "xA90": 0.21,
         "xGI": 2.12,
         "ictIndex": 30,
-        "priceChangeTarget": -7.778819119025304,
+        "priceChangeTarget": -9.511993382961125,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -141902,7 +141902,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.13,
         "ictIndex": 10.3,
-        "priceChangeTarget": -58.160237388724035,
+        "priceChangeTarget": -60.05361930294906,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -142249,7 +142249,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.16,
         "ictIndex": 9,
-        "priceChangeTarget": -41.1371237458194,
+        "priceChangeTarget": -44.31137724550898,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -142588,7 +142588,7 @@ export const PLAYERS = [
         "team": "LEE",
         "position": "DEF",
         "price": 4.9,
-        "ownership": 12.2,
+        "ownership": 12.3,
         "points": 82,
         "xG": 2.75,
         "xA": 1.39,
@@ -142596,7 +142596,7 @@ export const PLAYERS = [
         "xA90": 0.1,
         "xGI": 4.14,
         "ictIndex": 66.1,
-        "priceChangeTarget": 54.74369866893232,
+        "priceChangeTarget": 55.64665690580771,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -142943,7 +142943,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 0.97,
         "ictIndex": 35.2,
-        "priceChangeTarget": 72.7475800446761,
+        "priceChangeTarget": 72.42744063324538,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -143290,7 +143290,7 @@ export const PLAYERS = [
         "xA90": 0.1,
         "xGI": 2.26,
         "ictIndex": 54.3,
-        "priceChangeTarget": 34.70722930978083,
+        "priceChangeTarget": 36.226469320304645,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -143976,7 +143976,7 @@ export const PLAYERS = [
         "team": "LEE",
         "position": "DEF",
         "price": 5.4,
-        "ownership": 14.8,
+        "ownership": 14.9,
         "points": 85,
         "xG": 1.18,
         "xA": 0.41,
@@ -143984,7 +143984,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 1.59,
         "ictIndex": 65.3,
-        "priceChangeTarget": 85.40521438668132,
+        "priceChangeTarget": 85.27565618248933,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -144331,7 +144331,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 2.33,
         "ictIndex": 46.8,
-        "priceChangeTarget": -76.4808362369338,
+        "priceChangeTarget": -74.80680061823803,
         "setPieceDuty": {
             "pk": false,
             "fk": true,
@@ -144678,7 +144678,7 @@ export const PLAYERS = [
         "xA90": 0.09,
         "xGI": 2.11,
         "ictIndex": 50.1,
-        "priceChangeTarget": -99.1670873296315,
+        "priceChangeTarget": -99.11751045053414,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -145025,7 +145025,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.29,
         "ictIndex": 15.3,
-        "priceChangeTarget": -97.48743718592965,
+        "priceChangeTarget": -97.68518518518519,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -145372,7 +145372,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 1.82,
         "ictIndex": 49.4,
-        "priceChangeTarget": -90.85487077534792,
+        "priceChangeTarget": -91.73553719008265,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -145719,7 +145719,7 @@ export const PLAYERS = [
         "xA90": 0.11,
         "xGI": 1.81,
         "ictIndex": 35.1,
-        "priceChangeTarget": -11.731315042573321,
+        "priceChangeTarget": -11.51566469093988,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -146413,7 +146413,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -1.4517176187426486,
+        "priceChangeTarget": -9.855268121812387,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -146760,7 +146760,7 @@ export const PLAYERS = [
         "xA90": 0.29,
         "xGI": 1.59,
         "ictIndex": 7.3,
-        "priceChangeTarget": 78.839590443686,
+        "priceChangeTarget": 77.98165137614679,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -147107,7 +147107,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0.5,
-        "priceChangeTarget": -45.45454545454545,
+        "priceChangeTarget": -57.14285714285714,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -147454,7 +147454,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 2.38,
         "ictIndex": 28.8,
-        "priceChangeTarget": -4.136947218259629,
+        "priceChangeTarget": -4.380475594493117,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -147792,8 +147792,8 @@ export const PLAYERS = [
         "web_name": "Calvert-Lewin",
         "team": "LEE",
         "position": "FWD",
-        "price": 6.4,
-        "ownership": 27.7,
+        "price": 6.5,
+        "ownership": 27.9,
         "points": 83,
         "xG": 10.13,
         "xA": 0.75,
@@ -147801,7 +147801,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 10.88,
         "ictIndex": 88.6,
-        "priceChangeTarget": 89.63946481462568,
+        "priceChangeTarget": 89.93444937009582,
         "setPieceDuty": {
             "pk": true,
             "fk": false,
@@ -148148,7 +148148,7 @@ export const PLAYERS = [
         "xA90": 0.13,
         "xGI": 1.14,
         "ictIndex": 17.7,
-        "priceChangeTarget": -8.150470219435736,
+        "priceChangeTarget": -8.484005563282336,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -148842,7 +148842,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 2.912621359223301,
+        "priceChangeTarget": -4.424778761061947,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -149189,7 +149189,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.02,
         "ictIndex": 38.1,
-        "priceChangeTarget": 67.36886861737081,
+        "priceChangeTarget": 67.17635765222161,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -149536,7 +149536,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 1.72,
         "ictIndex": 41.8,
-        "priceChangeTarget": 67.23330869672333,
+        "priceChangeTarget": 66.9172932330827,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -149883,7 +149883,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -35.714285714285715,
+        "priceChangeTarget": -36.17021276595745,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -150230,7 +150230,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -23.699421965317917,
+        "priceChangeTarget": -25.925925925925924,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -150577,7 +150577,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -0.5847953216374269,
+        "priceChangeTarget": -1.0309278350515463,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -150924,7 +150924,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -73.79032258064517,
+        "priceChangeTarget": -74.26470588235294,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -151271,7 +151271,7 @@ export const PLAYERS = [
         "xA90": 0.16,
         "xGI": 0.34,
         "ictIndex": 6.6,
-        "priceChangeTarget": 38.028169014084504,
+        "priceChangeTarget": 33.33333333333333,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -151618,7 +151618,7 @@ export const PLAYERS = [
         "xA90": 0.22,
         "xGI": 0.05,
         "ictIndex": 1.4,
-        "priceChangeTarget": 2.564102564102564,
+        "priceChangeTarget": 27.337617122582046,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -151965,7 +151965,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.01,
         "ictIndex": 31.5,
-        "priceChangeTarget": 24.288604180714767,
+        "priceChangeTarget": 23.882224645583424,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -152312,7 +152312,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -17.307692307692307,
+        "priceChangeTarget": -18.26086956521739,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -152659,7 +152659,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -64.16382252559727,
+        "priceChangeTarget": -63.494539781591264,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -153353,7 +153353,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 9.803921568627452,
+        "priceChangeTarget": 6.896551724137931,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -153700,7 +153700,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -45.09803921568628,
+        "priceChangeTarget": -48.214285714285715,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -154039,7 +154039,7 @@ export const PLAYERS = [
         "team": "LIV",
         "position": "DEF",
         "price": 6.4,
-        "ownership": 12.4,
+        "ownership": 12.3,
         "points": 56,
         "xG": 0.75,
         "xA": 0.52,
@@ -154047,7 +154047,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 1.27,
         "ictIndex": 57,
-        "priceChangeTarget": -98.97382141182312,
+        "priceChangeTarget": -98.97956656346749,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -154394,7 +154394,7 @@ export const PLAYERS = [
         "xA90": 0.25,
         "xGI": 0.98,
         "ictIndex": 23,
-        "priceChangeTarget": 14.795918367346939,
+        "priceChangeTarget": 15.681818181818183,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -154741,7 +154741,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.87,
         "ictIndex": 43.2,
-        "priceChangeTarget": -10.961038961038962,
+        "priceChangeTarget": -11.985526910900045,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -155088,7 +155088,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.11,
         "ictIndex": 2.1,
-        "priceChangeTarget": 40.98360655737705,
+        "priceChangeTarget": 41.81818181818181,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -155435,7 +155435,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 4.3478260869565215,
+        "priceChangeTarget": 6.666666666666667,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -156130,7 +156130,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 1.47,
         "ictIndex": 52.9,
-        "priceChangeTarget": 67.83735439116967,
+        "priceChangeTarget": 68.0624286258089,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -156477,7 +156477,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 16.27906976744186,
+        "priceChangeTarget": 19.148936170212767,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -156824,7 +156824,7 @@ export const PLAYERS = [
         "xA90": 0.09,
         "xGI": 0.18,
         "ictIndex": 4.7,
-        "priceChangeTarget": -12.5,
+        "priceChangeTarget": -12.643678160919542,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -157510,7 +157510,7 @@ export const PLAYERS = [
         "team": "LIV",
         "position": "MID",
         "price": 8.1,
-        "ownership": 37.1,
+        "ownership": 37.2,
         "points": 88,
         "xG": 3.52,
         "xA": 3.87,
@@ -157518,7 +157518,7 @@ export const PLAYERS = [
         "xA90": 0.26,
         "xGI": 7.39,
         "ictIndex": 141.6,
-        "priceChangeTarget": 45.78485997930997,
+        "priceChangeTarget": 44.71103355791446,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -157857,7 +157857,7 @@ export const PLAYERS = [
         "team": "LIV",
         "position": "MID",
         "price": 7,
-        "ownership": 5,
+        "ownership": 5.1,
         "points": 131,
         "xG": 1.98,
         "xA": 2.52,
@@ -157865,7 +157865,7 @@ export const PLAYERS = [
         "xA90": 0.29,
         "xGI": 4.5,
         "ictIndex": 57.7,
-        "priceChangeTarget": 93.35048267087102,
+        "priceChangeTarget": 93.25460368294635,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -158204,7 +158204,7 @@ export const PLAYERS = [
         "team": "LIV",
         "position": "MID",
         "price": 6.9,
-        "ownership": 17,
+        "ownership": 16.9,
         "points": 57,
         "xG": 2.98,
         "xA": 2.53,
@@ -158212,7 +158212,7 @@ export const PLAYERS = [
         "xA90": 0.21,
         "xGI": 5.51,
         "ictIndex": 98.7,
-        "priceChangeTarget": -76.60736716034235,
+        "priceChangeTarget": -76.81889763779527,
         "setPieceDuty": {
             "pk": true,
             "fk": true,
@@ -158559,7 +158559,7 @@ export const PLAYERS = [
         "xA90": 0.4,
         "xGI": 2.99,
         "ictIndex": 37.7,
-        "priceChangeTarget": -59.50752393980848,
+        "priceChangeTarget": -59.70970970970971,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -158906,7 +158906,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -2.4390243902439024,
+        "priceChangeTarget": -4.761904761904762,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -159253,7 +159253,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.34,
         "ictIndex": 17.3,
-        "priceChangeTarget": -94.75218658892129,
+        "priceChangeTarget": -95.25065963060686,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -159600,7 +159600,7 @@ export const PLAYERS = [
         "xA90": 0.14,
         "xGI": 3.38,
         "ictIndex": 53.2,
-        "priceChangeTarget": 1.2610340479192939,
+        "priceChangeTarget": 0.4997223764575236,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -160294,7 +160294,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -83.33333333333334,
+        "priceChangeTarget": -84.375,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -160641,7 +160641,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 0.77,
         "ictIndex": 21,
-        "priceChangeTarget": 73.32228666114334,
+        "priceChangeTarget": 72.83763277693474,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -160988,7 +160988,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -20.413760498433177,
+        "priceChangeTarget": 5.80669259126401,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -161335,7 +161335,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 2.68,
         "ictIndex": 53.1,
-        "priceChangeTarget": -3.331624807790876,
+        "priceChangeTarget": -4.58628841607565,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -161682,7 +161682,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0.2,
-        "priceChangeTarget": -20,
+        "priceChangeTarget": -17.117117117117118,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -162022,7 +162022,7 @@ export const PLAYERS = [
         "team": "LIV",
         "position": "FWD",
         "price": 9.2,
-        "ownership": 24,
+        "ownership": 23.9,
         "points": 76,
         "xG": 8.16,
         "xA": 0.65,
@@ -162030,7 +162030,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 8.81,
         "ictIndex": 95.4,
-        "priceChangeTarget": -89.63057922865809,
+        "priceChangeTarget": -89.48276286932308,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -162377,7 +162377,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -4.477611940298507,
+        "priceChangeTarget": -4.827586206896552,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -162724,7 +162724,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.94,
         "ictIndex": 13.9,
-        "priceChangeTarget": -54.54545454545454,
+        "priceChangeTarget": -55.88235294117647,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -163071,7 +163071,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -15.167095115681233,
+        "priceChangeTarget": -14.148681055155876,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -163758,7 +163758,7 @@ export const PLAYERS = [
         "team": "LIV",
         "position": "DEF",
         "price": 5.5,
-        "ownership": 5.3,
+        "ownership": 5.2,
         "points": 64,
         "xG": 1.32,
         "xA": 0.44,
@@ -163766,7 +163766,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 1.76,
         "ictIndex": 40.2,
-        "priceChangeTarget": -87.8819898228735,
+        "priceChangeTarget": -88.9373652274209,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -164113,7 +164113,7 @@ export const PLAYERS = [
         "xA90": 0.19,
         "xGI": 4.79,
         "ictIndex": 55.8,
-        "priceChangeTarget": -32.429935324915306,
+        "priceChangeTarget": -32.9685746352413,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -164460,7 +164460,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 60,
+        "priceChangeTarget": 62.7906976744186,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -164808,7 +164808,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 75.43859649122807,
+        "priceChangeTarget": 74.19354838709677,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -165155,7 +165155,7 @@ export const PLAYERS = [
         "xA90": 0.2,
         "xGI": 4.88,
         "ictIndex": 72.1,
-        "priceChangeTarget": 21.123960968558006,
+        "priceChangeTarget": 19.410279384214384,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -165502,7 +165502,7 @@ export const PLAYERS = [
         "xA90": 0.16,
         "xGI": 5.52,
         "ictIndex": 89,
-        "priceChangeTarget": -51.28817393490009,
+        "priceChangeTarget": -52.09755006152813,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -165849,7 +165849,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 28.9,
-        "priceChangeTarget": -68.28788304751194,
+        "priceChangeTarget": -69.29573965966961,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -166196,7 +166196,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -13.043478260869565,
+        "priceChangeTarget": -20,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -166543,7 +166543,7 @@ export const PLAYERS = [
         "xA90": 0.11,
         "xGI": 2.26,
         "ictIndex": 26.9,
-        "priceChangeTarget": -58.2744702320888,
+        "priceChangeTarget": -58.734494139069085,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -166890,7 +166890,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 1.88,
         "ictIndex": 47,
-        "priceChangeTarget": -66.3782866836302,
+        "priceChangeTarget": -67.2941879575676,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -167237,7 +167237,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 0.81,
         "ictIndex": 30.9,
-        "priceChangeTarget": -69.0677966101695,
+        "priceChangeTarget": -68.5903500473037,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -167575,7 +167575,7 @@ export const PLAYERS = [
         "web_name": "Rúben",
         "team": "MCI",
         "position": "DEF",
-        "price": 5.5,
+        "price": 5.4,
         "ownership": 1.7,
         "points": 39,
         "xG": 0.92,
@@ -167584,7 +167584,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 2.03,
         "ictIndex": 40.3,
-        "priceChangeTarget": -31.64179104477612,
+        "priceChangeTarget": -32.76651406147809,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -167931,7 +167931,7 @@ export const PLAYERS = [
         "xA90": 0.15,
         "xGI": 3.14,
         "ictIndex": 55.8,
-        "priceChangeTarget": 21.693578873467626,
+        "priceChangeTarget": 19.876543209876544,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -168278,7 +168278,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -35.483870967741936,
+        "priceChangeTarget": -35.22267206477733,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -168625,7 +168625,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.57,
         "ictIndex": 33,
-        "priceChangeTarget": -7.042253521126761,
+        "priceChangeTarget": -10.162916989914663,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -168972,7 +168972,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 51.64291503634914,
+        "priceChangeTarget": 84.27073492731313,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -169319,7 +169319,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.2,
         "ictIndex": 6.6,
-        "priceChangeTarget": -72.39855485361946,
+        "priceChangeTarget": -2.5423728813559325,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -169666,7 +169666,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0.2,
-        "priceChangeTarget": -26.666666666666668,
+        "priceChangeTarget": -25,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -170013,7 +170013,7 @@ export const PLAYERS = [
         "xA90": 0.2,
         "xGI": 2.68,
         "ictIndex": 55.3,
-        "priceChangeTarget": -79.1853848457622,
+        "priceChangeTarget": -79.2045608795982,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -170351,7 +170351,7 @@ export const PLAYERS = [
         "web_name": "Foden",
         "team": "MCI",
         "position": "MID",
-        "price": 6.8,
+        "price": 6.7,
         "ownership": 1.5,
         "points": 131,
         "xG": 2.53,
@@ -170360,7 +170360,7 @@ export const PLAYERS = [
         "xA90": 0.33,
         "xGI": 4.34,
         "ictIndex": 51.4,
-        "priceChangeTarget": -89.25671455340412,
+        "priceChangeTarget": -89.4559730790802,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -170698,7 +170698,7 @@ export const PLAYERS = [
         "web_name": "Cherki",
         "team": "MCI",
         "position": "MID",
-        "price": 7.5,
+        "price": 7.4,
         "ownership": 18.4,
         "points": 135,
         "xG": 2.21,
@@ -170707,7 +170707,7 @@ export const PLAYERS = [
         "xA90": 0.27,
         "xGI": 4.24,
         "ictIndex": 88,
-        "priceChangeTarget": -87.41431148526759,
+        "priceChangeTarget": -87.60430361406992,
         "setPieceDuty": {
             "pk": false,
             "fk": true,
@@ -171046,7 +171046,7 @@ export const PLAYERS = [
         "team": "MCI",
         "position": "MID",
         "price": 7.4,
-        "ownership": 3.2,
+        "ownership": 3.1,
         "points": 120,
         "xG": 1.05,
         "xA": 2.87,
@@ -171054,7 +171054,7 @@ export const PLAYERS = [
         "xA90": 0.31,
         "xGI": 3.92,
         "ictIndex": 74.2,
-        "priceChangeTarget": -70.3883495145631,
+        "priceChangeTarget": -70.79100460189285,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -171401,7 +171401,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -41.15389193287733,
+        "priceChangeTarget": -92.88331515540223,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -172095,7 +172095,7 @@ export const PLAYERS = [
         "xA90": 0.14,
         "xGI": 0.5,
         "ictIndex": 14.6,
-        "priceChangeTarget": -92,
+        "priceChangeTarget": -92.10526315789474,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -173830,7 +173830,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 13.76,
         "ictIndex": 132.1,
-        "priceChangeTarget": 78.8743107054573,
+        "priceChangeTarget": 77.4120777417862,
         "setPieceDuty": {
             "pk": true,
             "fk": false,
@@ -174177,7 +174177,7 @@ export const PLAYERS = [
         "xA90": 0.18,
         "xGI": 3.28,
         "ictIndex": 72.7,
-        "priceChangeTarget": 7.925099300170229,
+        "priceChangeTarget": 7.145275990518117,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -174524,7 +174524,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -6.666666666666667,
+        "priceChangeTarget": -2.857142857142857,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -174871,7 +174871,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 0.67,
         "ictIndex": 18.8,
-        "priceChangeTarget": -26.381215469613263,
+        "priceChangeTarget": -26.400000000000002,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -175218,7 +175218,7 @@ export const PLAYERS = [
         "xA90": 0.2,
         "xGI": 0.17,
         "ictIndex": 3.8,
-        "priceChangeTarget": -28.205128205128204,
+        "priceChangeTarget": -29.1866028708134,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -175566,7 +175566,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0.1,
-        "priceChangeTarget": -26.16487455197133,
+        "priceChangeTarget": -28.34890965732087,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -175914,7 +175914,7 @@ export const PLAYERS = [
         "xA90": 0.09,
         "xGI": 0.06,
         "ictIndex": 5,
-        "priceChangeTarget": -26.08695652173913,
+        "priceChangeTarget": -29.166666666666668,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -176261,7 +176261,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -21.951219512195124,
+        "priceChangeTarget": -18.681318681318682,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -176609,7 +176609,7 @@ export const PLAYERS = [
         "xA90": 0.11,
         "xGI": 2.5,
         "ictIndex": 66.9,
-        "priceChangeTarget": -67.08185053380782,
+        "priceChangeTarget": -69.00311526479751,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -176956,7 +176956,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.19,
         "ictIndex": 5.5,
-        "priceChangeTarget": -82.1917808219178,
+        "priceChangeTarget": -81.92771084337349,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -177298,12 +177298,12 @@ export const PLAYERS = [
         "ownership": 0.4,
         "points": 47,
         "xG": 0.24,
-        "xA": 0.38,
+        "xA": 0.39,
         "xG90": 0.04,
         "xA90": 0.06,
-        "xGI": 0.62,
+        "xGI": 0.63,
         "ictIndex": 21,
-        "priceChangeTarget": -20.53872053872054,
+        "priceChangeTarget": -20.238095238095237,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -177650,7 +177650,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -31.25,
+        "priceChangeTarget": -33.33333333333333,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -177997,7 +177997,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.04,
         "ictIndex": 38.6,
-        "priceChangeTarget": -72.19229175300455,
+        "priceChangeTarget": -72.15514087083791,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -178691,7 +178691,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 19.17808219178082,
+        "priceChangeTarget": 22.22222222222222,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -179034,12 +179034,12 @@ export const PLAYERS = [
         "ownership": 0.3,
         "points": 95,
         "xG": 1.87,
-        "xA": 0.47,
+        "xA": 0.51,
         "xG90": 0.36,
-        "xA90": 0.09,
-        "xGI": 2.34,
+        "xA90": 0.1,
+        "xGI": 2.38,
         "ictIndex": 39.4,
-        "priceChangeTarget": -46.53465346534654,
+        "priceChangeTarget": -46.08695652173913,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -179108,7 +179108,7 @@ export const PLAYERS = [
                 "opp": "BOU",
                 "loc": "H",
                 "diff": 3,
-                "actualPts": 5
+                "actualPts": 8
             },
             {
                 "gw": 9,
@@ -179160,7 +179160,7 @@ export const PLAYERS = [
             },
             {
                 "gw": 15,
-                "pts": 4.2,
+                "pts": 4.3,
                 "opp": "CRY",
                 "loc": "A",
                 "diff": 2,
@@ -179386,7 +179386,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.27,
         "ictIndex": 11,
-        "priceChangeTarget": -81.67938931297711,
+        "priceChangeTarget": -81.87919463087249,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -179727,13 +179727,13 @@ export const PLAYERS = [
         "price": 4.6,
         "ownership": 1.1,
         "points": 26,
-        "xG": 0.53,
+        "xG": 0.62,
         "xA": 1.34,
-        "xG90": 0.04,
+        "xG90": 0.05,
         "xA90": 0.1,
-        "xGI": 1.87,
+        "xGI": 1.96,
         "ictIndex": 57.1,
-        "priceChangeTarget": -30.393996247654787,
+        "priceChangeTarget": -27.863525588952072,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -179774,7 +179774,7 @@ export const PLAYERS = [
             },
             {
                 "gw": 5,
-                "pts": 2.9,
+                "pts": 3,
                 "opp": "FUL",
                 "loc": "A",
                 "diff": 2,
@@ -180058,7 +180058,7 @@ export const PLAYERS = [
         "news": "",
         "status": "a",
         "chanceOfPlaying": 100,
-        "xp10": 29.4,
+        "xp10": 29.5,
         "startProbability": 1,
         "dataConfidence": "medium",
         "historicalStartRate": 1,
@@ -180075,12 +180075,12 @@ export const PLAYERS = [
         "ownership": 3.8,
         "points": 25,
         "xG": 1.38,
-        "xA": 0.66,
+        "xA": 0.65,
         "xG90": 0.1,
         "xA90": 0.05,
-        "xGI": 2.04,
+        "xGI": 2.03,
         "ictIndex": 48.9,
-        "priceChangeTarget": -45.010706638115636,
+        "priceChangeTarget": -41.194141945174614,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -180427,7 +180427,7 @@ export const PLAYERS = [
         "xA90": 0.1,
         "xGI": 1.17,
         "ictIndex": 23.6,
-        "priceChangeTarget": -94.49225473321859,
+        "priceChangeTarget": -94.75308641975309,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -180774,7 +180774,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 0.57,
         "ictIndex": 26.4,
-        "priceChangeTarget": -95.74468085106383,
+        "priceChangeTarget": -95.24940617577197,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -181121,7 +181121,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.17,
         "ictIndex": 6.7,
-        "priceChangeTarget": -14.423076923076922,
+        "priceChangeTarget": -17.796610169491526,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -181468,7 +181468,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.39,
         "ictIndex": 17.7,
-        "priceChangeTarget": -36.40167364016737,
+        "priceChangeTarget": -34.31734317343174,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -181815,7 +181815,7 @@ export const PLAYERS = [
         "xA90": 0.09,
         "xGI": 1.42,
         "ictIndex": 39.1,
-        "priceChangeTarget": -29.587567244471007,
+        "priceChangeTarget": -29.430051813471504,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -182162,7 +182162,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -33.714285714285715,
+        "priceChangeTarget": -28.71287128712871,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -182850,13 +182850,13 @@ export const PLAYERS = [
         "price": 11.7,
         "ownership": 19.8,
         "points": 86,
-        "xG": 6.38,
-        "xA": 4.14,
-        "xG90": 0.43,
-        "xA90": 0.28,
-        "xGI": 10.52,
+        "xG": 6.37,
+        "xA": 4.31,
+        "xG90": 0.42,
+        "xA90": 0.29,
+        "xGI": 10.68,
         "ictIndex": 148.2,
-        "priceChangeTarget": -9.07018980805527,
+        "priceChangeTarget": 6.102507920528232,
         "setPieceDuty": {
             "pk": true,
             "fk": true,
@@ -183194,7 +183194,7 @@ export const PLAYERS = [
         "web_name": "Mbeumo",
         "team": "MUN",
         "position": "MID",
-        "price": 7.6,
+        "price": 7.5,
         "ownership": 11.5,
         "points": 62,
         "xG": 6.8,
@@ -183203,7 +183203,7 @@ export const PLAYERS = [
         "xA90": 0.18,
         "xGI": 9.29,
         "ictIndex": 108.5,
-        "priceChangeTarget": -74.43681613387685,
+        "priceChangeTarget": -76.27900785375161,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -183550,7 +183550,7 @@ export const PLAYERS = [
         "xA90": 0.16,
         "xGI": 4.01,
         "ictIndex": 70.4,
-        "priceChangeTarget": -89.77138018628281,
+        "priceChangeTarget": -88.65968801313629,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -183891,13 +183891,13 @@ export const PLAYERS = [
         "price": 6.8,
         "ownership": 0.9,
         "points": 75,
-        "xG": 1.34,
+        "xG": 1.48,
         "xA": 1.36,
-        "xG90": 0.25,
+        "xG90": 0.27,
         "xA90": 0.25,
-        "xGI": 2.7,
+        "xGI": 2.84,
         "ictIndex": 44.3,
-        "priceChangeTarget": 68.95674300254453,
+        "priceChangeTarget": 72.37261146496814,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -184238,13 +184238,13 @@ export const PLAYERS = [
         "price": 5.4,
         "ownership": 0.1,
         "points": 58,
-        "xG": 1.69,
-        "xA": 0.44,
-        "xG90": 0.36,
-        "xA90": 0.09,
-        "xGI": 2.13,
+        "xG": 1.75,
+        "xA": 0.45,
+        "xG90": 0.37,
+        "xA90": 0.1,
+        "xGI": 2.2,
         "ictIndex": 28.7,
-        "priceChangeTarget": -2.5,
+        "priceChangeTarget": -9.523809523809524,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -184365,7 +184365,7 @@ export const PLAYERS = [
             },
             {
                 "gw": 15,
-                "pts": 3.8,
+                "pts": 3.9,
                 "opp": "CRY",
                 "loc": "A",
                 "diff": 2,
@@ -184591,7 +184591,7 @@ export const PLAYERS = [
         "xA90": 0.1,
         "xGI": 2.11,
         "ictIndex": 27.7,
-        "priceChangeTarget": -51.5850144092219,
+        "priceChangeTarget": -55.05050505050505,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -184932,13 +184932,13 @@ export const PLAYERS = [
         "price": 5.5,
         "ownership": 1,
         "points": 44,
-        "xG": 0.67,
+        "xG": 0.69,
         "xA": 1.02,
-        "xG90": 0.06,
+        "xG90": 0.07,
         "xA90": 0.1,
-        "xGI": 1.69,
+        "xGI": 1.71,
         "ictIndex": 43.8,
-        "priceChangeTarget": -36.76148796498906,
+        "priceChangeTarget": -38.295788442703234,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -185257,7 +185257,7 @@ export const PLAYERS = [
         "saves90": 0,
         "goalsConceded": 23,
         "goalsConceded90": 2.21,
-        "dcPer90": 12.97,
+        "dcPer90": 13.06,
         "transferredThisSeason": false,
         "oldTeam": null,
         "news": "",
@@ -185632,7 +185632,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -91.48117575040469,
+        "priceChangeTarget": -70.84103156063617,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -185979,7 +185979,7 @@ export const PLAYERS = [
         "xA90": 0.15,
         "xGI": 0.59,
         "ictIndex": 12.3,
-        "priceChangeTarget": 21.338912133891213,
+        "priceChangeTarget": 19.083969465648856,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -186673,7 +186673,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -33.33333333333333,
+        "priceChangeTarget": -37.5,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -187021,7 +187021,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -60,
+        "priceChangeTarget": -60.24464831804281,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -187368,7 +187368,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.4,
         "ictIndex": 8.2,
-        "priceChangeTarget": -82.19584569732937,
+        "priceChangeTarget": -79.51482479784366,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -187715,7 +187715,7 @@ export const PLAYERS = [
         "xA90": 0.17,
         "xGI": 2.01,
         "ictIndex": 32.7,
-        "priceChangeTarget": -24.317295188556567,
+        "priceChangeTarget": -26.689576174112258,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -188409,7 +188409,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 72.72727272727273,
+        "priceChangeTarget": 70.2127659574468,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -188757,7 +188757,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -78.66534339443096,
+        "priceChangeTarget": 66.66666666666666,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -189104,7 +189104,7 @@ export const PLAYERS = [
         "xA90": 0.1,
         "xGI": 0.91,
         "ictIndex": 26.6,
-        "priceChangeTarget": -55.1948051948052,
+        "priceChangeTarget": -52.76967930029155,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -189451,7 +189451,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -65.73556797020484,
+        "priceChangeTarget": -65.48223350253807,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -189799,7 +189799,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -25,
+        "priceChangeTarget": -25.925925925925924,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -190146,7 +190146,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 2.127659574468085,
+        "priceChangeTarget": 4,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -190493,7 +190493,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 1.72,
         "ictIndex": 46.2,
-        "priceChangeTarget": -24.984187223276408,
+        "priceChangeTarget": -25.309080574108282,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -190840,7 +190840,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.16,
         "ictIndex": 11.5,
-        "priceChangeTarget": -43.944636678200695,
+        "priceChangeTarget": -44.51219512195122,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -191187,7 +191187,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.46,
         "ictIndex": 29.6,
-        "priceChangeTarget": -97.13207547169812,
+        "priceChangeTarget": -97.289972899729,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -191534,7 +191534,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.74,
         "ictIndex": 27.9,
-        "priceChangeTarget": -78.72523686477176,
+        "priceChangeTarget": -79.79719188767551,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -191881,7 +191881,7 @@ export const PLAYERS = [
         "xA90": 0.09,
         "xGI": 2.28,
         "ictIndex": 72.6,
-        "priceChangeTarget": 43.96529056008414,
+        "priceChangeTarget": 43.270873758290136,
         "setPieceDuty": {
             "pk": false,
             "fk": true,
@@ -192228,7 +192228,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.03,
         "ictIndex": 3.5,
-        "priceChangeTarget": -92.54658385093167,
+        "priceChangeTarget": -91.81286549707602,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -192914,7 +192914,7 @@ export const PLAYERS = [
         "team": "NEW",
         "position": "MID",
         "price": 6.5,
-        "ownership": 23.9,
+        "ownership": 24,
         "points": 98,
         "xG": 5.2,
         "xA": 1.95,
@@ -192922,7 +192922,7 @@ export const PLAYERS = [
         "xA90": 0.12,
         "xGI": 7.15,
         "ictIndex": 105,
-        "priceChangeTarget": 80.14061848298873,
+        "priceChangeTarget": 79.74340930005954,
         "setPieceDuty": {
             "pk": true,
             "fk": false,
@@ -193269,7 +193269,7 @@ export const PLAYERS = [
         "xA90": 0.12,
         "xGI": 2.08,
         "ictIndex": 41,
-        "priceChangeTarget": -67.31054977711739,
+        "priceChangeTarget": -67.76785714285715,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -193616,7 +193616,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 0.88,
         "ictIndex": 19.6,
-        "priceChangeTarget": 47.45762711864407,
+        "priceChangeTarget": 46.981627296587924,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -193963,7 +193963,7 @@ export const PLAYERS = [
         "xA90": 0.22,
         "xGI": 2.31,
         "ictIndex": 46.9,
-        "priceChangeTarget": 10.084033613445378,
+        "priceChangeTarget": 4.069050554870531,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -194310,7 +194310,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.6,
         "ictIndex": 12.6,
-        "priceChangeTarget": 65.95744680851064,
+        "priceChangeTarget": 65.33333333333333,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -194657,7 +194657,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 1.15,
         "ictIndex": 30.8,
-        "priceChangeTarget": -2.857142857142857,
+        "priceChangeTarget": -8.074534161490684,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -195004,7 +195004,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 3.28,
         "ictIndex": 48.9,
-        "priceChangeTarget": -79.97914494264859,
+        "priceChangeTarget": -80.45112781954887,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -195351,7 +195351,7 @@ export const PLAYERS = [
         "xA90": 0.19,
         "xGI": 0.65,
         "ictIndex": 13.4,
-        "priceChangeTarget": -64.35643564356435,
+        "priceChangeTarget": -60.37735849056604,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -195698,7 +195698,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.18,
         "ictIndex": 14,
-        "priceChangeTarget": -49.09090909090909,
+        "priceChangeTarget": -46.34146341463415,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -196396,7 +196396,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 3.7,
         "ictIndex": 36.5,
-        "priceChangeTarget": -98.50580193927834,
+        "priceChangeTarget": -98.60431654676259,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -196747,7 +196747,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 1.26,
         "ictIndex": 26.1,
-        "priceChangeTarget": -64.88970588235294,
+        "priceChangeTarget": -64.09395973154362,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -197445,7 +197445,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 0.1,
         "ictIndex": 1.3,
-        "priceChangeTarget": -11.904761904761903,
+        "priceChangeTarget": -17.894736842105264,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -197792,7 +197792,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.03,
         "ictIndex": 40.1,
-        "priceChangeTarget": -41.44827586206897,
+        "priceChangeTarget": -42.50309789343247,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -198139,7 +198139,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 0.58,
         "ictIndex": 27.5,
-        "priceChangeTarget": -95.53133514986376,
+        "priceChangeTarget": -95.8984375,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -198833,7 +198833,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 1.99,
         "ictIndex": 26.3,
-        "priceChangeTarget": 86.04968339016074,
+        "priceChangeTarget": 85.40934882464198,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -199180,7 +199180,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 41.428104479069674,
+        "priceChangeTarget": 0.22075055187637968,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -199527,7 +199527,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -3.0303030303030303,
+        "priceChangeTarget": -43.78260562790541,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -199875,7 +199875,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -17.77777777777778,
+        "priceChangeTarget": -16.610169491525422,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -200223,7 +200223,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 42.857142857142854,
+        "priceChangeTarget": 40.54054054054054,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -200570,7 +200570,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 16.129032258064516,
+        "priceChangeTarget": 9.090909090909092,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -200917,7 +200917,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 66.43835616438356,
+        "priceChangeTarget": 67.85714285714286,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -201264,7 +201264,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 5.77,
         "ictIndex": 56.2,
-        "priceChangeTarget": 71.25997340425532,
+        "priceChangeTarget": 73.83305875892367,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -201611,7 +201611,7 @@ export const PLAYERS = [
         "xA90": 0.09,
         "xGI": 2.22,
         "ictIndex": 60.2,
-        "priceChangeTarget": -58.6254772648386,
+        "priceChangeTarget": -58.46294602012809,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -201958,7 +201958,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.07,
         "ictIndex": 27.2,
-        "priceChangeTarget": -30.426356589147286,
+        "priceChangeTarget": -33.44709897610921,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -202305,7 +202305,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -30.76923076923077,
+        "priceChangeTarget": -35.714285714285715,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -202652,7 +202652,7 @@ export const PLAYERS = [
         "xA90": 0.1,
         "xGI": 2.47,
         "ictIndex": 61.1,
-        "priceChangeTarget": -77.59697256385998,
+        "priceChangeTarget": -78.73950962646042,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -203346,7 +203346,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.77,
         "ictIndex": 18.6,
-        "priceChangeTarget": 18.81533101045296,
+        "priceChangeTarget": 18.167456556082147,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -203693,7 +203693,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 2.15,
         "ictIndex": 62.9,
-        "priceChangeTarget": -89.77251363038165,
+        "priceChangeTarget": -86.87543983110486,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -204040,7 +204040,7 @@ export const PLAYERS = [
         "xA90": 0.11,
         "xGI": 0.6,
         "ictIndex": 16.2,
-        "priceChangeTarget": -58.226768968456945,
+        "priceChangeTarget": -58.03571428571429,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -204387,7 +204387,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 0.98,
         "ictIndex": 43.6,
-        "priceChangeTarget": -0.6012024048096193,
+        "priceChangeTarget": -3.327495621716287,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -204734,7 +204734,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 29.411764705882355,
+        "priceChangeTarget": 33.33333333333333,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -205081,7 +205081,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -44.761904761904766,
+        "priceChangeTarget": -47.23404255319149,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -205776,7 +205776,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 0.21,
         "ictIndex": 3.2,
-        "priceChangeTarget": 67.74193548387096,
+        "priceChangeTarget": 69.6969696969697,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -206462,7 +206462,7 @@ export const PLAYERS = [
         "team": "NFO",
         "position": "MID",
         "price": 8,
-        "ownership": 15.6,
+        "ownership": 15.5,
         "points": 69,
         "xG": 5.12,
         "xA": 3.67,
@@ -206470,7 +206470,7 @@ export const PLAYERS = [
         "xA90": 0.24,
         "xGI": 8.79,
         "ictIndex": 117.9,
-        "priceChangeTarget": -72.42123102996688,
+        "priceChangeTarget": -73.62758256507294,
         "setPieceDuty": {
             "pk": true,
             "fk": true,
@@ -206817,7 +206817,7 @@ export const PLAYERS = [
         "xA90": 0.1,
         "xGI": 0.31,
         "ictIndex": 5.9,
-        "priceChangeTarget": -14.285714285714285,
+        "priceChangeTarget": -14.074074074074074,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -207164,7 +207164,7 @@ export const PLAYERS = [
         "xA90": 0.15,
         "xGI": 5.64,
         "ictIndex": 53.9,
-        "priceChangeTarget": 65.6554712892741,
+        "priceChangeTarget": 66.94521819870009,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -208213,7 +208213,7 @@ export const PLAYERS = [
         "xA90": 0.16,
         "xGI": 3.22,
         "ictIndex": 55,
-        "priceChangeTarget": -84.25196850393701,
+        "priceChangeTarget": -84.17266187050359,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -208564,7 +208564,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.01,
         "ictIndex": 1.4,
-        "priceChangeTarget": -92.85714285714286,
+        "priceChangeTarget": -87.09677419354838,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -208915,7 +208915,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 0.32,
         "ictIndex": 9.8,
-        "priceChangeTarget": 11.377245508982035,
+        "priceChangeTarget": 15.869017632241814,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -209262,7 +209262,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.7,
         "ictIndex": 16.3,
-        "priceChangeTarget": -14.107485604606525,
+        "priceChangeTarget": -13.61099184199227,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -209609,7 +209609,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 1.67,
         "ictIndex": 8,
-        "priceChangeTarget": -96.95613249776186,
+        "priceChangeTarget": -96.90048939641109,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -209956,7 +209956,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 2.28,
         "ictIndex": 38.3,
-        "priceChangeTarget": 8.771929824561402,
+        "priceChangeTarget": 8.093994778067886,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -210303,7 +210303,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.03,
         "ictIndex": 1,
-        "priceChangeTarget": -27.27272727272727,
+        "priceChangeTarget": -18.367346938775512,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -210650,7 +210650,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 1.69,
         "ictIndex": 40.1,
-        "priceChangeTarget": 0.9746588693957114,
+        "priceChangeTarget": 4.09556313993174,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -210997,7 +210997,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.91,
         "ictIndex": 19.2,
-        "priceChangeTarget": -1.7094017094017095,
+        "priceChangeTarget": -2.111324376199616,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -211344,7 +211344,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -3.225806451612903,
+        "priceChangeTarget": -2.857142857142857,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -211691,7 +211691,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 45.09803921568628,
+        "priceChangeTarget": 41.81818181818181,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -212039,7 +212039,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 2.95,
         "ictIndex": 81.4,
-        "priceChangeTarget": -69.00768379824798,
+        "priceChangeTarget": -68.8926547688397,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -212386,7 +212386,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.13,
         "ictIndex": 3.9,
-        "priceChangeTarget": -93.75,
+        "priceChangeTarget": -94.28571428571428,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -212733,7 +212733,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 1.73,
         "ictIndex": 43.3,
-        "priceChangeTarget": -80.2534630120837,
+        "priceChangeTarget": -80.54454136928364,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -213080,7 +213080,7 @@ export const PLAYERS = [
         "xA90": 0.24,
         "xGI": 1.54,
         "ictIndex": 34.6,
-        "priceChangeTarget": -78.88888888888889,
+        "priceChangeTarget": -76.6497461928934,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -213427,7 +213427,7 @@ export const PLAYERS = [
         "xA90": 0.14,
         "xGI": 3.41,
         "ictIndex": 56.1,
-        "priceChangeTarget": -57.44089012517385,
+        "priceChangeTarget": -58.13191315034821,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -214121,7 +214121,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -53.84615384615385,
+        "priceChangeTarget": -53.23529411764706,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -214469,7 +214469,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 32.5,
-        "priceChangeTarget": -32.903500070851635,
+        "priceChangeTarget": -33.05434180564958,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -214816,7 +214816,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -14.127462665638365,
+        "priceChangeTarget": -12.663010359536866,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -215163,7 +215163,7 @@ export const PLAYERS = [
         "xA90": 0.05,
         "xGI": 0.18,
         "ictIndex": 16.8,
-        "priceChangeTarget": -72.71317829457364,
+        "priceChangeTarget": -73.35766423357664,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -215510,7 +215510,7 @@ export const PLAYERS = [
         "xA90": 0.15,
         "xGI": 2.48,
         "ictIndex": 37.1,
-        "priceChangeTarget": -34.79906289421517,
+        "priceChangeTarget": -35.20634920634921,
         "setPieceDuty": {
             "pk": false,
             "fk": true,
@@ -216204,7 +216204,7 @@ export const PLAYERS = [
         "xA90": 0.22,
         "xGI": 2.73,
         "ictIndex": 69.6,
-        "priceChangeTarget": 11.566707466340269,
+        "priceChangeTarget": 10.910560344827585,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -216551,7 +216551,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 1.1,
         "ictIndex": 38.8,
-        "priceChangeTarget": -15.707147512491854,
+        "priceChangeTarget": -16.348773841961854,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -217245,7 +217245,7 @@ export const PLAYERS = [
         "xA90": 0.21,
         "xGI": 0.86,
         "ictIndex": 12.5,
-        "priceChangeTarget": -20,
+        "priceChangeTarget": -21.235521235521233,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -217939,7 +217939,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.04,
         "ictIndex": 4.5,
-        "priceChangeTarget": -78.60199714693296,
+        "priceChangeTarget": -77.97695262483995,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -218286,7 +218286,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -3.3333333333333335,
+        "priceChangeTarget": -1.4925373134328357,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -218634,7 +218634,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 9.734513274336283,
+        "priceChangeTarget": 15.625,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -219329,7 +219329,7 @@ export const PLAYERS = [
         "xA90": 0.13,
         "xGI": 3.19,
         "ictIndex": 65.1,
-        "priceChangeTarget": -61.247669096457024,
+        "priceChangeTarget": -60.93606607525237,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -219676,7 +219676,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 9.67741935483871,
+        "priceChangeTarget": 6.25,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -220023,7 +220023,7 @@ export const PLAYERS = [
         "xA90": 0.09,
         "xGI": 1.34,
         "ictIndex": 38.3,
-        "priceChangeTarget": -8.411214953271028,
+        "priceChangeTarget": -8.21529745042493,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -220370,7 +220370,7 @@ export const PLAYERS = [
         "xA90": 0.18,
         "xGI": 3.05,
         "ictIndex": 46.6,
-        "priceChangeTarget": 56.227714250584036,
+        "priceChangeTarget": 56.90756302521008,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -220717,7 +220717,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.85,
         "ictIndex": 29.3,
-        "priceChangeTarget": -64.70588235294117,
+        "priceChangeTarget": -65.59139784946237,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -221064,7 +221064,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 50,
+        "priceChangeTarget": 46.666666666666664,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -221758,7 +221758,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 1.76,
         "ictIndex": 30.4,
-        "priceChangeTarget": -60.47904191616767,
+        "priceChangeTarget": -63.04347826086957,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -222105,7 +222105,7 @@ export const PLAYERS = [
         "xA90": 0.12,
         "xGI": 0.49,
         "ictIndex": 11.5,
-        "priceChangeTarget": -33.33333333333333,
+        "priceChangeTarget": -34.285714285714285,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -222452,7 +222452,7 @@ export const PLAYERS = [
         "xA90": 0.11,
         "xGI": 0.14,
         "ictIndex": 8.6,
-        "priceChangeTarget": -55.90551181102362,
+        "priceChangeTarget": -54.794520547945204,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -222790,7 +222790,7 @@ export const PLAYERS = [
         "web_name": "Gray",
         "team": "TOT",
         "position": "MID",
-        "price": 4.9,
+        "price": 4.8,
         "ownership": 0.2,
         "points": 37,
         "xG": 0.64,
@@ -222799,7 +222799,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 1.41,
         "ictIndex": 36.8,
-        "priceChangeTarget": -59.217877094972074,
+        "priceChangeTarget": -59.899749373433586,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -223493,7 +223493,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -77.10651828298887,
+        "priceChangeTarget": -76.70454545454545,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -223841,7 +223841,7 @@ export const PLAYERS = [
         "xA90": 0.13,
         "xGI": 1.47,
         "ictIndex": 40.7,
-        "priceChangeTarget": -72.12643678160919,
+        "priceChangeTarget": -72.3156532988357,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -224188,7 +224188,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 4.76,
         "ictIndex": 61.1,
-        "priceChangeTarget": -20.344029110155475,
+        "priceChangeTarget": -19.344454199590285,
         "setPieceDuty": {
             "pk": true,
             "fk": false,
@@ -225229,7 +225229,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0.1,
-        "priceChangeTarget": -50,
+        "priceChangeTarget": -52.38095238095239,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -225576,7 +225576,7 @@ export const PLAYERS = [
         "xA90": 0.17,
         "xGI": 1.85,
         "ictIndex": 32.9,
-        "priceChangeTarget": -81.77364037236649,
+        "priceChangeTarget": -81.38273836421148,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -225923,7 +225923,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -24.59016393442623,
+        "priceChangeTarget": -23.943661971830984,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -226270,7 +226270,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.82,
         "ictIndex": 26.8,
-        "priceChangeTarget": 63.63636363636363,
+        "priceChangeTarget": 66.02972399150742,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -226617,7 +226617,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0.06,
         "ictIndex": 31.5,
-        "priceChangeTarget": -32.42074927953891,
+        "priceChangeTarget": -33.12322722975102,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -227311,7 +227311,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -46.666666666666664,
+        "priceChangeTarget": -35.38461538461539,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -227658,7 +227658,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 0.47,
         "ictIndex": 16.3,
-        "priceChangeTarget": -94.38444924406048,
+        "priceChangeTarget": -94.48818897637796,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -228005,7 +228005,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 2.26,
         "ictIndex": 59,
-        "priceChangeTarget": 24.970131421744323,
+        "priceChangeTarget": 29.016786570743403,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -228344,7 +228344,7 @@ export const PLAYERS = [
         "team": "SUN",
         "position": "DEF",
         "price": 4.1,
-        "ownership": 2.2,
+        "ownership": 2.3,
         "points": 62,
         "xG": 1.75,
         "xA": 1.86,
@@ -228352,7 +228352,7 @@ export const PLAYERS = [
         "xA90": 0.14,
         "xGI": 3.61,
         "ictIndex": 44.9,
-        "priceChangeTarget": 73.11746987951807,
+        "priceChangeTarget": 77.25913781463979,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -228699,7 +228699,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.04,
         "ictIndex": 4.5,
-        "priceChangeTarget": -93.47826086956522,
+        "priceChangeTarget": -94.1747572815534,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -229046,7 +229046,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.68,
         "ictIndex": 35,
-        "priceChangeTarget": 9.929078014184398,
+        "priceChangeTarget": 3.75,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -229393,7 +229393,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 86.27212644938771,
+        "priceChangeTarget": -63.88282062350967,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -230087,7 +230087,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 1.64,
         "ictIndex": 34.9,
-        "priceChangeTarget": 27.9890774331968,
+        "priceChangeTarget": 27.35229759299781,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -230781,7 +230781,7 @@ export const PLAYERS = [
         "xA90": 0.08,
         "xGI": 1.17,
         "ictIndex": 21.3,
-        "priceChangeTarget": -34.883720930232556,
+        "priceChangeTarget": -41.74757281553398,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -231128,7 +231128,7 @@ export const PLAYERS = [
         "xA90": 0.17,
         "xGI": 5.94,
         "ictIndex": 65.6,
-        "priceChangeTarget": -96.66048237476808,
+        "priceChangeTarget": -96.76781002638522,
         "setPieceDuty": {
             "pk": true,
             "fk": false,
@@ -231475,7 +231475,7 @@ export const PLAYERS = [
         "xA90": 0.36,
         "xGI": 0.87,
         "ictIndex": 3.6,
-        "priceChangeTarget": 42.857142857142854,
+        "priceChangeTarget": 38.46153846153847,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -231822,7 +231822,7 @@ export const PLAYERS = [
         "xA90": 0.2,
         "xGI": 1.97,
         "ictIndex": 48.9,
-        "priceChangeTarget": -99.6316758747698,
+        "priceChangeTarget": -99.5609220636663,
         "setPieceDuty": {
             "pk": false,
             "fk": true,
@@ -232169,7 +232169,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 1.19,
         "ictIndex": 43.4,
-        "priceChangeTarget": -37.41496598639456,
+        "priceChangeTarget": -27.9383429672447,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -233210,7 +233210,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 0.66,
         "ictIndex": 18.4,
-        "priceChangeTarget": -78.04878048780488,
+        "priceChangeTarget": -78.49462365591397,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -233557,7 +233557,7 @@ export const PLAYERS = [
         "xA90": 0.09,
         "xGI": 1.03,
         "ictIndex": 11.6,
-        "priceChangeTarget": -98.75776397515527,
+        "priceChangeTarget": -96.62921348314607,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -233904,7 +233904,7 @@ export const PLAYERS = [
         "xA90": 0.07,
         "xGI": 0.03,
         "ictIndex": 0.5,
-        "priceChangeTarget": 69.23076923076923,
+        "priceChangeTarget": 60,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -234251,7 +234251,7 @@ export const PLAYERS = [
         "xA90": 0.04,
         "xGI": 1.18,
         "ictIndex": 27,
-        "priceChangeTarget": -26.785714285714285,
+        "priceChangeTarget": -29.599999999999998,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -234598,7 +234598,7 @@ export const PLAYERS = [
         "xA90": 0.02,
         "xGI": 4.35,
         "ictIndex": 41.5,
-        "priceChangeTarget": -46.51274651274651,
+        "priceChangeTarget": -51.38382321390259,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -234945,7 +234945,7 @@ export const PLAYERS = [
         "xA90": 0.03,
         "xGI": 3.95,
         "ictIndex": 30.2,
-        "priceChangeTarget": -80.93819806403573,
+        "priceChangeTarget": -80.97139055222887,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -235292,7 +235292,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.04,
         "ictIndex": 2.8,
-        "priceChangeTarget": -71.55898818266633,
+        "priceChangeTarget": 86.1672527639906,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -235639,7 +235639,7 @@ export const PLAYERS = [
         "xA90": 0.06,
         "xGI": 0.95,
         "ictIndex": 19.8,
-        "priceChangeTarget": 46.164978292329955,
+        "priceChangeTarget": 47.69230769230769,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -235986,7 +235986,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.45,
         "ictIndex": 10.9,
-        "priceChangeTarget": -10.44776119402985,
+        "priceChangeTarget": -10.526315789473683,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -236333,7 +236333,7 @@ export const PLAYERS = [
         "xA90": 0.09,
         "xGI": 0.01,
         "ictIndex": 0,
-        "priceChangeTarget": -4.333868378812198,
+        "priceChangeTarget": 0.8837525492861998,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -236680,7 +236680,7 @@ export const PLAYERS = [
         "xA90": 0.01,
         "xGI": 0.09,
         "ictIndex": 1.4,
-        "priceChangeTarget": 61.904761904761905,
+        "priceChangeTarget": 68,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -237028,7 +237028,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": -34.78260869565217,
+        "priceChangeTarget": -36,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -237375,7 +237375,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 46.666666666666664,
+        "priceChangeTarget": 48.93617021276596,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -237722,7 +237722,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 60,
+        "priceChangeTarget": 56.62650602409639,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
@@ -238069,7 +238069,7 @@ export const PLAYERS = [
         "xA90": 0,
         "xGI": 0,
         "ictIndex": 0,
-        "priceChangeTarget": 33.33333333333333,
+        "priceChangeTarget": 45.45454545454545,
         "setPieceDuty": {
             "pk": false,
             "fk": false,
